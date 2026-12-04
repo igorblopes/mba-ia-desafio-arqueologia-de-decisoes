@@ -34,3 +34,7 @@ Nenhuma nova divergência factual foi criada. O diagrama preserva as limitaçõe
 ## Auditoria de containers C4 — Passo 19
 
 Nenhuma nova divergência factual foi criada. A única ressalva de modelagem é a natureza do S3: o Compose confirma `adobe/s3mock` como serviço da topologia de referência, enquanto a produção e a propriedade operacional do armazenamento permanecem desconhecidas. O C4 N2 registra essa distinção sem inferir implantação produtiva.
+
+## Auditoria de componentes C4 — Passo 20
+
+Nenhuma nova divergência factual foi criada. A fronteira de componentes segue a organização observável do código; a ausência de uma camada formal, repositórios dedicados ou separação arquitetural adicional foi preservada como fato do as-is, não corrigida por idealização.

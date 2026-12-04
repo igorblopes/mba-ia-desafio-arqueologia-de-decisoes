@@ -28,3 +28,7 @@ Nenhum novo erro de investigação foi identificado. Uma tentativa inicial de re
 ## Passo 19
 
 Nenhum erro real de investigação foi identificado. A classificação do S3 como container C4 foi mantida porque o serviço S3Mock está explicitamente no Compose e no HLD; a ressalva sobre produção desconhecida foi registrada em divergências e Needs Input. Não foram criados containers para jobs, classes ou volumes.
+
+## Passo 20
+
+Nenhum erro real de investigação foi identificado. A revisão adversarial confirmou que o C3 não fragmenta controllers, models, jobs ou bibliotecas em componentes artificiais e não inclui responsabilidades exclusivas do worker/scheduler como componentes internos.

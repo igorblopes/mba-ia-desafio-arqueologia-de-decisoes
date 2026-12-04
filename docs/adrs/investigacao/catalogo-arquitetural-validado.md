@@ -31,3 +31,9 @@ A renderização remota foi validada visualmente. A validação local por `java 
 O catálogo de containers C4 foi consolidado em [catalogo-de-containers-c4.md](catalogo-de-containers-c4.md). Os sete containers confirmados no HEAD são Nginx, aplicação web/API, worker, scheduler, PostgreSQL, Redis e S3/S3Mock. O worker e o scheduler são unidades de execução separadas no Compose, embora compartilhem imagem e código com a aplicação.
 
 O container principal para expansão no Nível 3 é `app`. Controllers, models, jobs individuais, volumes e bibliotecas foram mantidos fora do nível de containers.
+
+## Atualização — Passo 20
+
+O catálogo de componentes C4 foi consolidado em [catalogo-de-componentes-c4.md](catalogo-de-componentes-c4.md), com dez componentes no container `app`: entrada web/API; autenticação/tenancy; agenda/disponibilidade; persistência/domínio; lembretes; anexos; segurança de dados; eventos; operação; observabilidade.
+
+O C4 Nível 3 não transforma worker, scheduler, bancos, jobs individuais ou classes em componentes do `app`. A validação integrada dos três níveis permanece reservada ao Passo 21.

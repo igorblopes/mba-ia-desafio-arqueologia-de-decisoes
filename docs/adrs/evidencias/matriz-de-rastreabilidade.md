@@ -73,3 +73,7 @@ O diagrama `docs/c4/horalis-c1.puml` é rastreado em detalhe na [matriz específ
 ## Rastreabilidade do C4 Nível 2 — Passo 19
 
 O diagrama `docs/c4/horalis-c2.puml` é rastreado na [matriz específica do C4 N2](matriz-de-rastreabilidade-c4-n2.md). A matriz cobre os sete containers, os atores herdados, os sistemas externos, os protocolos e as relações internas/externas.
+
+## Rastreabilidade do C4 Nível 3 — Passo 20
+
+O diagrama `docs/c4/horalis-c3.puml` é rastreado na [matriz específica do C4 N3](matriz-de-rastreabilidade-c4-n3.md), cobrindo componentes, arquivos representativos, dependências internas e relações com containers/serviços externos.

@@ -47,3 +47,9 @@ O render remoto via Kroki/PlantUML foi concluído com sucesso e a saída PNG foi
 O diagrama [`docs/c4/horalis-c2.puml`](../../c4/horalis-c2.puml) expande Horalis em sete containers confirmados no HEAD: Nginx, aplicação web/API, worker, scheduler, PostgreSQL, Redis e armazenamento S3/S3Mock. O inventário completo está no [catálogo de containers](catalogo-de-containers-c4.md).
 
 O container `app` foi selecionado para o C4 Nível 3. A validação remota e a inspeção visual passaram; a validação local segue bloqueada por Java/Docker indisponíveis. O C4 Nível 3 não foi produzido.
+
+## Resultado do Passo 20 — C4 Nível 3
+
+O diagrama [`docs/c4/horalis-c3.puml`](../../c4/horalis-c3.puml) expande exclusivamente o container `app` e representa dez componentes confirmados por código. Os demais containers do C2 permanecem externos à fronteira expandida.
+
+A renderização remota dos três níveis passou e o C3 foi inspecionado visualmente. A validação local e o comando global PlantUML continuam bloqueados pela ausência de Java e do daemon Docker. A validação integrada foi reservada ao Passo 21.

@@ -1,0 +1,69 @@
+@startuml horalis-c3
+
+' C4 Nível 3 — Componentes do container Aplicação web/API
+' Referência arquitetural: HEAD_COMMIT=89ba715711ffdee5c84a49b252d315845ce307cb
+' BASE_COMMIT=683762ff17c93179b597bb06c703a80d82d82d06
+
+!include <C4/C4_Component>
+
+LAYOUT_LEFT_RIGHT()
+SHOW_LEGEND()
+
+title Component Diagram — Aplicação web/API da Horalis
+
+Person(ator_clinica, "Usuário da clínica", "Opera o painel web.")
+Person(ator_paciente, "Paciente", "Consulta e gerencia agendamentos pela API.")
+System_Ext(consumidor_api, "Aplicativo ou consumidor externo da API", "Cliente externo da API REST v1.")
+System_Ext(whatsapp, "WhatsApp Cloud", "Provedor externo de mensagens template.")
+System_Ext(twilio, "Twilio SMS", "Provedor externo de mensagens SMS.")
+System_Ext(sentry, "Sentry", "Serviço opcional de erros e tracing.")
+
+Container_Ext(nginx, "Proxy web", "Nginx 1.27.5 Alpine", "Recebe HTTP e encaminha PHP por FastCGI.")
+Container_Ext(worker, "Worker de filas", "PHP/Laravel queue:work", "Executa jobs de lembrete em processo separado.")
+Container_Ext(scheduler, "Scheduler", "PHP/Laravel schedule:work", "Executa o agendamento periódico em processo separado.")
+Container_Ext(postgres, "Banco relacional", "PostgreSQL 16.15", "Persistência relacional.")
+Container_Ext(redis, "Cache, sessão e filas", "Redis 7.2.16 / Predis", "Cache, sessões e transporte das filas.")
+Container_Ext(s3, "Armazenamento de anexos", "S3 compatível", "Arquivos e URLs temporárias.")
+
+Container_Boundary(app, "Aplicação web/API — Laravel 10 / PHP-FPM 8.2") {
+    Component(entrada, "Entrada web/API", "Rotas, controllers, validação, views e recursos", "Recebe requisições web e API v1, coordena respostas e encaminha casos de uso aos componentes internos.")
+    Component(auth_tenancy, "Autenticação e tenancy", "Middleware, Sanctum, TenantContext e TenantScope", "Autentica usuários/pacientes e aplica o contexto e o isolamento lógico da clínica.")
+    Component(agenda, "Agenda e disponibilidade", "Disponibilidade e controllers de agenda", "Calcula horários, conflitos, bloqueios e feriados e coordena criação/cancelamento de agendamentos.")
+    Component(persistencia, "Persistência e domínio", "Models Eloquent e migrations", "Representa entidades clínicas, relações e operações de persistência no modelo relacional.")
+    Component(lembretes, "Lembretes", "Commands, Jobs, fábrica e canais", "Seleciona agendamentos, deduplica, despacha e executa lembretes com retries e fallback de canais.")
+    Component(anexos, "Anexos", "ArmazenamentoAnexos e Anexo", "Guarda metadados, envia arquivos ao S3 e produz URLs temporárias.")
+    Component(seguranca_dados, "Segurança de dados", "Casts encrypted/hashed, HashCpf e regra Cpf", "Protege dados sensíveis e calcula HMAC do CPF para busca.")
+    Component(eventos, "Eventos de domínio", "AgendamentoStatusAlterado e listeners", "Registra mudanças de status e atualiza a lista de espera quando aplicável.")
+    Component(operacao, "Operação", "Kernel, Commands e health check", "Registra agendamento, comandos Artisan, prontidão e tarefas operacionais da aplicação.")
+    Component(observabilidade, "Observabilidade", "Logs, Handler e integração Sentry", "Registra eventos/falhas e encaminha erros ao Sentry quando configurado.")
+}
+
+Rel(ator_clinica, entrada, "Usa o painel web", "HTTP via Nginx")
+Rel(ator_paciente, entrada, "Autentica e gerencia agendamentos", "HTTPS/JSON — API v1 via Nginx")
+Rel(consumidor_api, entrada, "Consome a API REST v1", "HTTPS/JSON via Nginx")
+Rel(nginx, entrada, "Encaminha requisições PHP", "FastCGI")
+
+Rel(entrada, auth_tenancy, "Aplica autenticação e contexto da clínica", "Chamadas internas Laravel")
+Rel(entrada, agenda, "Invoca casos de uso de agenda", "Chamadas internas PHP")
+Rel(entrada, persistencia, "Consulta e atualiza recursos", "Eloquent/ORM")
+Rel(entrada, anexos, "Solicita upload e URL temporária", "Chamadas internas PHP")
+Rel(auth_tenancy, persistencia, "Carrega usuário, paciente e tenant", "Eloquent/ORM")
+Rel(agenda, persistencia, "Lê disponibilidade e grava agendamentos", "Eloquent + transação/lock")
+Rel(persistencia, postgres, "Persiste entidades e tokens", "PDO/PostgreSQL")
+Rel(seguranca_dados, persistencia, "Transforma campos sensíveis", "Casts/Eloquent + HMAC")
+Rel(anexos, persistencia, "Persiste metadados do anexo", "Eloquent/ORM")
+Rel(anexos, s3, "Armazena arquivo e solicita URL", "Flysystem S3/HTTP")
+Rel(agenda, eventos, "Dispara mudança de status", "Event dispatcher Laravel")
+Rel(eventos, persistencia, "Registra status e atualiza espera", "Eloquent/ORM")
+Rel(operacao, lembretes, "Agenda/enfileira lembretes", "Artisan/Scheduler")
+Rel(scheduler, operacao, "Executa schedule:work", "PHP CLI")
+Rel(worker, lembretes, "Executa o job de lembrete", "Laravel queue")
+Rel(lembretes, persistencia, "Busca agendamento e paciente", "Eloquent/ORM")
+Rel(lembretes, redis, "Deduplica e transporta jobs", "Redis/Predis")
+Rel(lembretes, whatsapp, "Envia template", "HTTPS — Graph API")
+Rel(lembretes, twilio, "Envia SMS no fallback", "HTTPS — Twilio/form + Basic Auth")
+Rel(entrada, observabilidade, "Registra erros e eventos", "Logging/Handler")
+Rel(lembretes, observabilidade, "Registra falhas de envio", "Logging")
+Rel(observabilidade, sentry, "Envia erros/tracing quando configurado", "Sentry SDK/HTTPS")
+
+@enduml

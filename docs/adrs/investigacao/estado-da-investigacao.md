@@ -45,7 +45,8 @@
 | 17 | Validação do HLD contra código e ADRs | Concluído | auditoria/relatorio-de-validacao-do-hld.md |
 | 18 | Elaboração e validação do C4 Nível 1 — Contexto | Concluído com bloqueio operacional local | c4/horalis-c1.puml |
 | 19 | Elaboração e validação do C4 Nível 2 — Containers | Concluído com bloqueio operacional local | c4/horalis-c2.puml |
-| 20 | Elaboração e validação do C4 Nível 3 — Componentes | Próximo passo autorizado | — |
+| 20 | Elaboração e validação do C4 Nível 3 — Componentes | Concluído com bloqueio operacional local | c4/horalis-c3.puml |
+| 21 | Validação integrada dos diagramas C4 e HLD | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -63,6 +64,15 @@
 - Validação local PlantUML: BLOCKED; Java não instalado e daemon Docker indisponível.
 - C2/C3: não produzidos, conforme escopo do passo.
 - Estado de homologação: INCOMPLETO até reexecução local do comando obrigatório em ambiente habilitado.
+
+## Atualização do Passo 20
+
+- C4 Nível 3: elaborado expandindo exclusivamente o container `app`.
+- Componentes: 10 confirmados e representados; 26 relações PlantUML rastreadas.
+- Cobertura e granularidade: PASS; classes, jobs individuais, bibliotecas e containers externos não foram fragmentados em componentes.
+- Renderização remota dos três níveis: PASS; inspeção visual do C3 PASS.
+- Validação local/global PlantUML: BLOCKED; Java ausente e daemon Docker indisponível.
+- Próxima atividade autorizada: validação integrada do C1, C2, C3 e HLD no Passo 21.
 
 ## Atualização do Passo 19
 

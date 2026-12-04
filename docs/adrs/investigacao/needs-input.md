@@ -29,6 +29,8 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 | NI-016 | Topologia e ownership produtivo do S3 | Apenas Compose/S3Mock está versionado | Confirmar ambiente de implantação | Pendente |
 | NI-017 | Configuração efetiva dos provedores de mensagens | `.env.example` usa drivers `log` | Confirmar configuração e observabilidade externa | Pendente |
 
+| NI-018 | Granularidade interna além dos dez agrupamentos C4 | Código permite detalhes adicionais, mas não há decisão formal de módulos | Validar continuidade no Passo 21 sem transformar C3 em LLD | Pendente |
+
 ## Resultado da auditoria epistemológica — Passo 12
 
 Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.
