@@ -14,3 +14,7 @@ Referência: `HEAD_COMMIT=89ba715711ffdee5c84a49b252d315845ce307cb`; `BASE_COMMI
 | Segurança | Sanctum, sessão, CSRF, tenancy, criptografia de campos e HMAC CPF | EV-HEAD-010, 013–016 | ADR-006, 009, 010 | Preparada | Política de papéis incompleta |
 | Observabilidade | Logs, health check e integração Sentry opcional | EV-HEAD-023, 024 | ADR-007 | Preparada | DSN/produção e métricas |
 | Riscos | Configuração default `log`, autorização por papel não aplicada, secrets de exemplo e migrações no entrypoint | EV-HEAD-015, 024, 030 | ADR-007, 011 | Preparada | Avaliação operacional externa |
+
+## Auditoria do HLD — Passo 17
+
+As dez seções foram confrontadas com o código e passaram após correção do link da ADR-007. A matriz específica está em `docs/adrs/auditoria/matriz-de-validacao-do-hld.md`.

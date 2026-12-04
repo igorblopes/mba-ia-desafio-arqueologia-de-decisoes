@@ -31,3 +31,7 @@ Controllers/rotas, middleware de autenticação e tenancy, modelos Eloquent/migr
 ## Relações e limitações
 
 Protocolos identificados: HTTP/JSON, HTTP Graph API, HTTP form-encoded Twilio, PDO PostgreSQL, Redis, Flysystem S3 e FastCGI Nginx→PHP-FPM. A topologia de produção, autoscaling, observabilidade efetiva e implementação do consumidor mobile permanecem desconhecidas.
+
+## Resultado da auditoria do HLD — Passo 17
+
+Os elementos de contexto, containers e componentes foram validados contra o HLD corrigido. Não houve omissão de container ou relação arquitetural; a produção dos diagramas oficiais permanece reservada ao Passo 18.

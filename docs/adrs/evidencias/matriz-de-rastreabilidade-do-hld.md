@@ -18,3 +18,7 @@ Referência: `HEAD_COMMIT=89ba715711ffdee5c84a49b252d315845ce307cb`.
 | HLD-012 | Drivers de mensagem no exemplo são `log` | EV-HEAD-030 | ADR-011 | Configuração local; produção desconhecida |
 
 O HLD não transforma relações históricas em mecanismos atuais sem evidência no HEAD.
+
+## Resultado da auditoria — Passo 17
+
+As 12 afirmações passaram na reauditoria contra o código e as ADRs. A única correção foi o link documental da ADR-007 no HLD; nenhuma afirmação arquitetural ou evidência foi alterada.

@@ -270,3 +270,7 @@ Não há confirmação de produção, deploy, volumes reais, autoscaling, HA, ob
 ## Parecer final
 
 **CONCLUÍDO.** A engenharia reversa estática do HEAD foi realizada com rastreabilidade suficiente para a elaboração posterior do HLD e dos diagramas C4. As limitações operacionais estão explicitadas e não foram convertidas em fatos.
+
+## Validação do HLD — Passo 17
+
+O HLD foi confrontado com este inventário e com o código do HEAD. Os 7 containers, 10 componentes e 30 evidências permanecem correspondentes; a auditoria corrigiu somente um link documental de ADR.

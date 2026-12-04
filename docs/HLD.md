@@ -72,7 +72,7 @@ O Compose é uma configuração de execução disponível no repositório; não 
 
 ### ADRs aplicáveis
 
-As ADRs [ADR-001](adrs/ADR-001-monolito-laravel-blade.md), [ADR-003](adrs/ADR-003-filas-lembretes.md), [ADR-004](adrs/ADR-004-canais-lembrete.md), [ADR-005](adrs/ADR-005-api-v1.md), [ADR-006](adrs/ADR-006-sanctum-api.md), [ADR-007](adrs/ADR-008-s3-sessoes-redis.md), [ADR-009](adrs/ADR-009-criptografia-hash.md), [ADR-010](adrs/ADR-010-tenant-id-escopo-global.md), [ADR-011](adrs/ADR-011-whatsapp-fallback.md) e [ADR-012](adrs/ADR-012-servico-disponibilidade.md) têm mecanismos observáveis ou parcialmente observáveis no HEAD. [ADR-002](adrs/ADR-002-isolamento-schema-clinica.md) é histórica e substituída; não representa a arquitetura atual.
+As ADRs [ADR-001](adrs/ADR-001-monolito-laravel-blade.md), [ADR-003](adrs/ADR-003-filas-lembretes.md), [ADR-004](adrs/ADR-004-canais-lembrete.md), [ADR-005](adrs/ADR-005-api-v1.md), [ADR-006](adrs/ADR-006-sanctum-api.md), [ADR-007](adrs/ADR-007-infraestrutura-distribuida.md), [ADR-009](adrs/ADR-009-criptografia-hash.md), [ADR-010](adrs/ADR-010-tenant-id-escopo-global.md), [ADR-011](adrs/ADR-011-whatsapp-fallback.md) e [ADR-012](adrs/ADR-012-servico-disponibilidade.md) têm mecanismos observáveis ou parcialmente observáveis no HEAD. [ADR-002](adrs/ADR-002-isolamento-schema-clinica.md) é histórica e substituída; não representa a arquitetura atual.
 
 ## 3. Componentes
 

@@ -1,6 +1,6 @@
 # Estado da investigação
 
-- Etapa atual: Passo 16 concluído; validação do HLD contra código e ADRs é a próxima investigação.
+- Etapa atual: Passo 17 concluído; elaboração do C4 Nível 1 é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.
 - Evidências catalogadas: 90 (31 documentais + 21 do histórico Git + 38 de código).
@@ -9,7 +9,7 @@
 - Divergências: 4.
 - Needs Input preliminares: 9.
 - Relações candidatas: 5.
-- Erros reais da IA registrados: 3 (ERRO-001..ERRO-003, todos corrigidos).
+- Erros reais da IA registrados: 5 (ERRO-001..ERRO-005, todos corrigidos).
 - Commits inventariados: 163/163 (100%), do root até o BASE_COMMIT.
 - Investigações de código: 13/13 realizadas; evidências EV-COD-001..038.
 - Candidatas consolidadas: 16 fichas; regra dos 3 Es aplicada individualmente.
@@ -21,7 +21,8 @@
 - Índice, linha do tempo e grafo: concluídos; 12 nós, 9 relações normalizadas e 4 candidatos descartados documentados.
 - Engenharia reversa do HEAD: concluída; 30 evidências `EV-HEAD-001..030`, 7 containers C4 preparados, 10 componentes lógicos e matriz HLD/C4 produzidas.
 - HLD: elaborado em `docs/HLD.md`, com dez seções obrigatórias, 12 afirmações rastreadas, 7 containers e 10 componentes.
-- Próxima atividade autorizada: validação do HLD no Passo 17.
+- Validação do HLD: concluída; 16/16 gates PASS após correção de um link de baixa severidade; base pronta para C4.
+- Próxima atividade autorizada: elaboração do C4 Nível 1 no Passo 18.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -41,7 +42,8 @@
 | 14 | Índice oficial, linha do tempo e grafo de decisões | Concluído | ../README.md |
 | 15 | Engenharia reversa da arquitetura atual no HEAD | Concluído | investigacao/analise-da-arquitetura-no-head.md |
 | 16 | Elaboração do HLD e preparação dos diagramas C4 | Concluído | ../../HLD.md |
-| 17 | Validação do HLD contra código e ADRs | Pendente | — |
+| 17 | Validação do HLD contra código e ADRs | Concluído | auditoria/relatorio-de-validacao-do-hld.md |
+| 18 | Elaboração e validação do C4 Nível 1 — Contexto | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
