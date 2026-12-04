@@ -38,3 +38,7 @@ Nenhuma nova divergência factual foi criada. A única ressalva de modelagem é 
 ## Auditoria de componentes C4 — Passo 20
 
 Nenhuma nova divergência factual foi criada. A fronteira de componentes segue a organização observável do código; a ausência de uma camada formal, repositórios dedicados ou separação arquitetural adicional foi preservada como fato do as-is, não corrigida por idealização.
+
+## Auditoria integrada — Passo 21
+
+Foi identificada e corrigida a divergência de fronteira do S3 entre C1/C3 e C2. Após a correção para `ContainerDb_Ext` no C2, não permanecem divergências semânticas relevantes entre os níveis. Permanecem apenas limitações já conhecidas sobre topologia produtiva e ownership do S3.

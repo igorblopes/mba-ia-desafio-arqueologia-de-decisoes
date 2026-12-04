@@ -136,3 +136,7 @@ O C4 N2 também reutiliza `EV-HEAD-001..030`, sem fabricar novos fatos primário
 ## Rastreabilidade do C4 Nível 3 — Passo 20
 
 O C4 N3 reutiliza `EV-HEAD-001..030`, sem criar fatos primários novos. Os dez componentes, seus arquivos constituintes e suas dependências estão detalhados na [matriz de rastreabilidade C4 N3](matriz-de-rastreabilidade-c4-n3.md).
+
+## Validação integrada — Passo 21
+
+A auditoria integrada reutilizou as 30 evidências `EV-HEAD-*` e as matrizes de cada nível. A correção de fronteira do S3 é uma correção de representação, não uma nova evidência primária.

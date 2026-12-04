@@ -4,7 +4,7 @@
 |---|---|---|---|
 | VC2-01 — Referência arquitetural | PASS | Nenhuma | PASS |
 | VC2-02 — PlantUML/C4 Container | BLOCKED local | Render remoto via Kroki | PASS remoto; local BLOCKED |
-| VC2-03 — Fronteira Horalis | PASS | S3 documentado como dependência do Compose | PASS |
+| VC2-03 — Fronteira Horalis | FAIL na auditoria integrada | S3 movido para `ContainerDb_Ext`, alinhando C1/C3/HLD | PASS |
 | VC2-04 — Inventário de containers | PASS | Nenhuma | PASS; 7/7 |
 | VC2-05 — Tecnologias e responsabilidades | PASS | Nenhuma | PASS; 7/7 |
 | VC2-06 — Unidades de execução | PASS | Compartilhamento de imagem explicitado | PASS |

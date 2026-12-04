@@ -31,6 +31,8 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 
 | NI-018 | Granularidade interna além dos dez agrupamentos C4 | Código permite detalhes adicionais, mas não há decisão formal de módulos | Validar continuidade no Passo 21 sem transformar C3 em LLD | Pendente |
 
+| NI-019 | Execução local da validação integrada PlantUML | Java ausente e Docker sem daemon | Reexecutar C1/C2/C3 individual e globalmente em ambiente habilitado | Bloqueada operacionalmente |
+
 ## Resultado da auditoria epistemológica — Passo 12
 
 Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.

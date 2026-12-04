@@ -19,7 +19,7 @@
 | C2-006 | Cache, sessão e filas | `redis` | Redis 7.2.16, Predis | Cache, sessões e transporte das filas | EV-HEAD-008, 009 |
 | C2-007 | Armazenamento de anexos | `s3` | S3 compatível; S3Mock 4.7 no Compose | Persistir binários e fornecer URLs temporárias | EV-HEAD-006, 017 |
 
-O Compose comprova a topologia de referência versionada, não a topologia produtiva. O S3 foi mantido como container arquitetural do inventário do HLD porque possui serviço configurado no Compose; sua gestão produtiva permanece desconhecida e foi preservada como limitação.
+O Compose comprova a topologia de referência versionada, não a topologia produtiva. O S3 foi mantido como container/serviço arquitetural do inventário do HLD porque possui serviço configurado no Compose, mas permanece fora da fronteira da Horalis no C4 N2, em continuidade com o C4 N1 e o C4 N3. Sua gestão produtiva permanece desconhecida.
 
 ## Unidades investigadas e excluídas
 

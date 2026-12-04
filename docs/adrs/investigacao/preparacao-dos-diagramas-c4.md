@@ -53,3 +53,7 @@ O container `app` foi selecionado para o C4 Nível 3. A validação remota e a i
 O diagrama [`docs/c4/horalis-c3.puml`](../../c4/horalis-c3.puml) expande exclusivamente o container `app` e representa dez componentes confirmados por código. Os demais containers do C2 permanecem externos à fronteira expandida.
 
 A renderização remota dos três níveis passou e o C3 foi inspecionado visualmente. A validação local e o comando global PlantUML continuam bloqueados pela ausência de Java e do daemon Docker. A validação integrada foi reservada ao Passo 21.
+
+## Resultado do Passo 21 — Validação integrada
+
+A auditoria integrada identificou e corrigiu uma inconsistência de fronteira: o S3 foi movido para fora de `System_Boundary(horalis)` no C2, como `ContainerDb_Ext`, mantendo continuidade com C1/C3 e com a ressalva do HLD sobre Compose versus produção. Os três diagramas foram re-renderizados remotamente após a correção.

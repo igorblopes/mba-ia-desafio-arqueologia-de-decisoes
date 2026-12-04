@@ -16,7 +16,7 @@ Os atores e o consumidor externo entram pelo Nginx; Nginx usa FastCGI com a apli
 
 ## 4. Consistência e auditoria adversarial
 
-Foram excluídos controllers, models, jobs individuais, volumes, bibliotecas, mobile não versionado e mecanismos históricos obsoletos. Não foram inventados brokers, caches, workers adicionais, réplicas, APIs ou topologias produtivas. O S3 é apresentado como container da topologia Compose/HLD, com a ressalva de que sua gestão produtiva não é comprovada.
+Foram excluídos controllers, models, jobs individuais, volumes, bibliotecas, mobile não versionado e mecanismos históricos obsoletos. Não foram inventados brokers, caches, workers adicionais, réplicas, APIs ou topologias produtivas. O S3 é apresentado como serviço/container externo da topologia Compose/HLD, com a ressalva de que sua gestão produtiva não é comprovada.
 
 ## 5. Validação
 
@@ -28,4 +28,4 @@ O container `app` foi selecionado para expansão. Os componentes candidatos são
 
 ## 7. Parecer
 
-O C4 Nível 2 está semanticamente elaborado, rastreado e visualmente validado por renderização remota. O Passo 19 permanece **INCOMPLETO** porque os critérios exigem a execução local do PlantUML ou Docker, impossibilitada neste ambiente.
+O C4 Nível 2 está semanticamente elaborado, rastreado e visualmente validado por renderização remota. Após a auditoria integrada, a fronteira do S3 foi corrigida e o diagrama foi re-renderizado. O Passo 19 permanece **INCOMPLETO** porque os critérios exigem a execução local do PlantUML ou Docker, impossibilitada neste ambiente.

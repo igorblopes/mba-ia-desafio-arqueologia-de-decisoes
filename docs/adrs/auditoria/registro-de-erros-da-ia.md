@@ -32,3 +32,9 @@ Nenhum erro real de investigação foi identificado. A classificação do S3 com
 ## Passo 20
 
 Nenhum erro real de investigação foi identificado. A revisão adversarial confirmou que o C3 não fragmenta controllers, models, jobs ou bibliotecas em componentes artificiais e não inclui responsabilidades exclusivas do worker/scheduler como componentes internos.
+
+## Passo 21
+
+| Erro ID | Data | Sessão | Afirmação | Evidência refutadora | Correção | Impacto | Situação |
+|---|---|---|---|---|---|---|---|
+| ERRO-006 | 2026-12-04 | SES-021 | C2 colocava S3 dentro da fronteira Horalis | C1, C3 e HLD tratam S3 como dependência externa/ownership desconhecido | Alterado `ContainerDb` para `ContainerDb_Ext`; catálogo, matriz, relatório e continuidade atualizados; diagramas re-renderizados | Médio; consistência de fronteira entre níveis | Corrigido |

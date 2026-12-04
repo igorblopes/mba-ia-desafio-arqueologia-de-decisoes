@@ -46,7 +46,8 @@
 | 18 | Elaboração e validação do C4 Nível 1 — Contexto | Concluído com bloqueio operacional local | c4/horalis-c1.puml |
 | 19 | Elaboração e validação do C4 Nível 2 — Containers | Concluído com bloqueio operacional local | c4/horalis-c2.puml |
 | 20 | Elaboração e validação do C4 Nível 3 — Componentes | Concluído com bloqueio operacional local | c4/horalis-c3.puml |
-| 21 | Validação integrada dos diagramas C4 e HLD | Próximo passo autorizado | — |
+| 21 | Validação integrada dos diagramas C4 e HLD | Concluído semanticamente com bloqueio operacional local | auditoria/relatorio-de-validacao-arquitetural-integrada.md |
+| 22 | Consolidação da rastreabilidade e registros de uso da IA | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -64,6 +65,15 @@
 - Validação local PlantUML: BLOCKED; Java não instalado e daemon Docker indisponível.
 - C2/C3: não produzidos, conforme escopo do passo.
 - Estado de homologação: INCOMPLETO até reexecução local do comando obrigatório em ambiente habilitado.
+
+## Atualização do Passo 21
+
+- Auditoria integrada: 28 gates avaliados; 1 inconsistência semântica de fronteira corrigida.
+- S3: externo em C1, C2 e C3; inventariado como serviço/container do Compose/HLD com ownership produtivo desconhecido.
+- HLD e C1/C2/C3: consistentes após a correção; 10 seções HLD revisadas.
+- Renderização remota dos três diagramas: PASS; inspeção visual realizada.
+- Validação local e global PlantUML: BLOCKED por ausência de Java e daemon Docker.
+- Próxima atividade autorizada: consolidação da rastreabilidade e registros de uso da IA no Passo 22.
 
 ## Atualização do Passo 20
 

@@ -37,3 +37,7 @@ O container principal para expansão no Nível 3 é `app`. Controllers, models, 
 O catálogo de componentes C4 foi consolidado em [catalogo-de-componentes-c4.md](catalogo-de-componentes-c4.md), com dez componentes no container `app`: entrada web/API; autenticação/tenancy; agenda/disponibilidade; persistência/domínio; lembretes; anexos; segurança de dados; eventos; operação; observabilidade.
 
 O C4 Nível 3 não transforma worker, scheduler, bancos, jobs individuais ou classes em componentes do `app`. A validação integrada dos três níveis permanece reservada ao Passo 21.
+
+## Resultado da auditoria integrada — Passo 21
+
+O S3 permanece no inventário de sete serviços/containers do HLD, mas é uma dependência externa à fronteira da Horalis nos diagramas C1, C2 e C3. Essa correção eliminou a única inconsistência semântica de fronteira encontrada na auditoria integrada.
