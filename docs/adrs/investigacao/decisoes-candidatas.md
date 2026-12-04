@@ -18,3 +18,5 @@ Todas são preliminares, sem numeração/status definitivo de ADR.
 | DEC-CAND-012 | WhatsApp Cloud API com fallback SMS | 2023 | EV-SLACK-015/016 | Sim | Pendente | Confirmar HEAD |
 | DEC-CAND-013 | Resiliência de jobs de lembrete | 2024 | EV-SLACK-017 | Indeterminado | Pendente | Classificar |
 | DEC-CAND-014 | Entrypoint do Compose com espera/migrate/seed | 2025 | EV-SLACK-018 | Indeterminado | Pendente | Classificar |
+| DEC-CAND-015 | Infraestrutura distribuída com scheduler/health check/load balancer | 2021 | EV-GIT-010 | Indeterminado | Pendente | Separar migração AWS de componentes operacionais |
+| DEC-CAND-016 | Extração do cálculo de disponibilidade para serviço | 2025 | EV-GIT-020 | Indeterminado | Pendente | Engenharia reversa e 3 Es |

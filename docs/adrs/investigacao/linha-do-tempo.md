@@ -18,3 +18,20 @@
 | EVT-014 | 2025-03-11 | Compose aguarda banco e roda migrate/seed | SRC-006 | EV-SLACK-018 | DEC-CAND-014 | Avaliar 3 Es |
 
 Linha exclusivamente documental; não consolida cronologia Git nem vigência atual.
+
+## Eventos do histórico Git
+
+| Evento ID | Data | Natureza | Descrição | Hash | Evidências Git | Candidato | Situação |
+|---|---|---|---|---|---|---|---|
+| EVT-GIT-001 | 2019-04-01 | Inicialização | Projeto Laravel 5.8 e remoção do frontend do skeleton | c5c258b; 92b00f0 | EV-GIT-001/002 | DEC-CAND-001 | Preliminar |
+| EVT-GIT-002 | 2019-05-08/10 | Introdução | Migrations de tenant, search_path e tenants:migrate | 7a4da6a; 797ec44 | EV-GIT-003/004 | DEC-CAND-002 | Preliminar |
+| EVT-GIT-003 | 2020-02-12/27 | Evolução | Redis/worker, job, enfileiramento, failed jobs e prevenção de duplicidade | e4cf1d5; d79772d; 6252025; 8142e75 | EV-GIT-005/006 | DEC-CAND-003 | Preliminar |
+| EVT-GIT-004 | 2020-03-10/16 | Evolução | CanalLembrete, Twilio e configuração por ambiente | 850b301; 8aad430; ecca671 | EV-GIT-007 | DEC-CAND-004 | Preliminar |
+| EVT-GIT-005 | 2021-03-02/23 | Interface | Sanctum, login por token e endpoints API v1 | 4381c6b; e75f608; 4f09b9c | EV-GIT-008/009 | DEC-CAND-005/006 | Preliminar |
+| EVT-GIT-006 | 2021-05/06 | Infraestrutura | Load balancer, scheduler próprio e health check | 69b2887; d93c79b; 3f8c39d | EV-GIT-010 | DEC-CAND-007 | Preliminar |
+| EVT-GIT-007 | 2021-08 | Infraestrutura | S3, URLs temporárias, migração de anexos e Redis para sessões | 72295a3; 1eec607; 220dd2e; 4e96d46 | EV-GIT-011/012 | DEC-CAND-008 | Preliminar |
+| EVT-GIT-008 | 2022-05/06 | Segurança/tenancy | Criptografia, hash, escopo global, tenant_id e remoção de schema | 1be1d22; 396964c; 08fab1a; 827b1b7 | EV-GIT-013/014/015 | DEC-CAND-009/010 | Preliminar |
+| EVT-GIT-009 | 2023-05/06 | Experimento/reversão | Scout/Meilisearch introduzido e revertido em três commits | a08461f; 8629f57; a9de541; 307e564; c99efbb | EV-GIT-016/017 | DEC-CAND-011 | Preliminar |
+| EVT-GIT-010 | 2023-09 | Integração | WhatsApp Cloud, opt-in, fallback e testes | 174d1ba; e1dc55f; 16d93d2; 0e38e8f | EV-GIT-018/019 | DEC-CAND-012 | Preliminar |
+| EVT-GIT-011 | 2025-01/02 | Refatoração estrutural | Disponibilidade extraída para serviço e API passa a utilizá-lo | e3b2252; 8cd4f7d | EV-GIT-020 | DEC-CAND-016 | Preliminar |
+| EVT-GIT-012 | 2025-03 | Infraestrutura | Entrypoint aguarda Postgres e executa migrations | eff7ee9 | EV-GIT-021 | DEC-CAND-014 | Preliminar |

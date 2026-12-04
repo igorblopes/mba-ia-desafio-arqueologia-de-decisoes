@@ -17,3 +17,12 @@
 | AF-013 | WhatsApp Cloud API foi comunicado como canal principal com fallback SMS | Evidência direta | EV-SLACK-015/016 | 012 | Pendente de Git |
 | AF-014 | Ajustes de timeout/tries/backoff foram relatados após repetição de SMS | Evidência direta | EV-SLACK-017 | 013 | Pendente |
 | AF-015 | Entrypoint de dev passou a aguardar Postgres e rodar migrate/seed | Evidência direta | EV-SLACK-018 | 014 | Pendente |
+| AF-016 | Commit 7a4da6a altera Kernel/Provider/Tenancy e move migrations para tenant | Evidência direta de Git | EV-GIT-002 | 002 | Confirmar engenharia reversa |
+| AF-017 | Enfileiramento foi implementado em sequência de Redis/worker, comando, job, failed jobs e lock | Evidência corroborada | EV-GIT-004/005/006, EV-SLACK-003/004 | 003 | Confirmar detalhes |
+| AF-018 | Sanctum e login por token foram introduzidos em commits separados | Evidência direta de Git | EV-GIT-008/009 | 006 | Confirmar escopo |
+| AF-019 | Anexos S3 e sessões Redis foram implementados por commits distintos após load balancer | Evidência corroborada | EV-GIT-010/011/012 | 008 | Confirmar comportamento |
+| AF-020 | Criptografia/escopo global/tenant_id/remocao de schema formam sequência de 2022 | Evidência corroborada de Git | EV-GIT-013/014/015 | 009/010 | Confirmar migração |
+| AF-021 | Meilisearch foi introduzido e revertido por três commits de revert | Evidência direta de Git | EV-GIT-016/017 | 011 | Avaliar 3 Es |
+| AF-022 | WhatsApp Cloud, opt-in e fallback possuem commits distintos | Evidência direta de Git | EV-GIT-018/019 | 012 | Confirmar HEAD |
+| AF-023 | Disponibilidade foi extraída para serviço e depois usada pela API | Evidência direta de Git | EV-GIT-020 | 016 | Engenharia reversa |
+| AF-024 | Não há commits de merge na ancestralidade investigada | Evidência direta de Git | Inventário Git | Geral | Verificada |
