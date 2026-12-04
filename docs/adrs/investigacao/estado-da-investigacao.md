@@ -49,7 +49,8 @@
 | 21 | Validação integrada dos diagramas C4 e HLD | Concluído semanticamente com bloqueio operacional local | auditoria/relatorio-de-validacao-arquitetural-integrada.md |
 | 22 | Consolidação da rastreabilidade e registros de uso da IA | Concluído com limitações de recuperação | auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md |
 | 23 | Elaboração da documentação final e README | Concluído com limitações declaradas | README.md |
-| 24 | Auditoria adversarial das evidências e cobertura arquitetural | Próximo passo autorizado | — |
+| 24 | Auditoria adversarial das evidências e cobertura arquitetural | Concluído semanticamente com 2 gates bloqueados | auditoria/relatorio-de-auditoria-adversarial.md |
+| 25 | Validação das restrições e consistência global da entrega | Próximo passo autorizado | investigacao/transferencia-para-passo-25.md |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -94,6 +95,16 @@
 - Links e consistência factual revisados; nenhum placeholder identificado.
 - Passo 24 preparado, sem antecipar sua auditoria adversarial.
 - Status: INCOMPLETO pelas limitações técnicas e pela recuperação parcial de logs/prompts/intervenções humanas.
+
+## Atualização do Passo 24
+
+- Inventário independente convergiu com 12 ADRs e quatro candidatos descartados; nenhum falso positivo foi confirmado e falso negativo não pode ser excluído contra a lista oculta.
+- Catálogo recontado: 120 IDs de evidência; 36 afirmações; 20 sessões; 20 prompts; seis erros reais.
+- Matriz de afirmações contestadas, matriz de cobertura arquitetural, matriz de validação adversarial e relatório consolidado produzidos.
+- 32 gates avaliados: 30 PASS e dois BLOCKED (lista oculta/falso negativo e validação local global PlantUML).
+- Correção material: README atualizado de 18/18 para 20/20 sessões/prompts no encerramento do passo; links e `git diff --check` revalidados.
+- HLD, C1, C2 e C3 permaneceram semanticamente consistentes; nenhuma ADR ou diagrama adicional precisou ser alterado.
+- Status: INCOMPLETO; validação local PlantUML, logs integrais, revisão humana formal e fontes privadas continuam indisponíveis.
 
 ## Atualização do Passo 20
 
