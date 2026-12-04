@@ -49,7 +49,7 @@ No BASE, permanecem indícios de vigência para ADR-001, 003, 004, 005, 006, 007
 
 - Tenancy: ADR-002 `superseded by` ADR-010; ADR-010 `depends on` ADR-009.
 - Canais: ADR-004 `amended by` ADR-011.
-- Operação: ADR-003 `depends on`/`relates to` ADR-007; ADR-008 `relates to` ADR-007.
+- Operação: ADR-008 `relates to` ADR-007; ADR-003 permanece associada apenas à decisão de canais.
 - API/domínio: ADR-012 `relates to` ADR-005.
 
 A relação de dependência entre criptografia e unificação foi corrigida no Passo 10: a pré-condição de segurança é anterior à reunião/implementação da unificação. A correção está registrada como `ERRO-002`.
@@ -67,7 +67,7 @@ O grafo preliminar está em [grafo-preliminar-de-decisoes.md](grafo-preliminar-d
 | Auditoria | Resultado |
 |---|---|
 | Status | 12 decisões possuem status permitido e justificativa |
-| Relações | 6 relações confirmadas; sem relações transitivas inventadas |
+| Relações | 7 relações confirmadas; sem relações transitivas inventadas |
 | Datas | Formato, fonte, janela e ordem verificados |
 | Numeração | ADR-001..ADR-012, sem lacunas, descartes não numerados |
 | Grafo/metadados | Arestas correspondem à matriz e ao mapeamento |

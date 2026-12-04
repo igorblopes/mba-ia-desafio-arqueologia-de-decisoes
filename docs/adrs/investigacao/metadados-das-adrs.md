@@ -4,7 +4,7 @@
 |---|---|---|---|---|---|---|
 | ADR-001 | 001 | 2019-04-02 | `Accepted` | EV-ATA-001, EV-GIT-001, EV-COD-001/002 | relates to ADR-002 | Vigência histórica |
 | ADR-002 | 002 | 2019-05-08 | `Superseded` | EV-ATA-002, EV-GIT-002/003/015 | superseded by ADR-010, relates to ADR-001 | Produção histórica |
-| ADR-003 | 003 | 2020-02-12 | `Accepted` | EV-SLACK-003/004, EV-GIT-004..006 | relates to ADR-004, depends on ADR-007 | Exatamente uma entrega |
+| ADR-003 | 003 | 2020-02-12 | `Accepted` | EV-SLACK-003/004, EV-GIT-004..006 | relates to ADR-004 | Exatamente uma entrega |
 | ADR-004 | 004 | 2020-03-10 | `Accepted` | EV-SLACK-005/006, EV-GIT-007 | amended by ADR-011, relates ADR-003 | Provedores |
 | ADR-005 | 005 | 2021-03-02 | `Accepted` | EV-SLACK-007, EV-GIT-008 | relates ADR-006/012 | Mobile |
 | ADR-006 | 006 | 2021-03-02 | `Accepted` | EV-SLACK-008, EV-GIT-008/009 | relates ADR-005 | Revogação |

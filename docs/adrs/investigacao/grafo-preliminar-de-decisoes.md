@@ -21,7 +21,6 @@ graph TD
   A11 -->|amends| A4
   A4 -.->|amended by| A11
   A3 ---|relates to| A4
-  A3 ---|depends on| A7
   A8 ---|relates to| A7
   A12 ---|relates to| A5
   A1 ---|relates to| A2
