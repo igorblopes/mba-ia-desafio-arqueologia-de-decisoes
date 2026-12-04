@@ -128,3 +128,7 @@ O HLD utiliza as evidências `EV-HEAD-001..030` por meio da [matriz de rastreabi
 ## Rastreabilidade do C4 Nível 1 — Passo 18
 
 O C4 reutiliza as evidências `EV-HEAD-001..030` e não cria novos fatos primários. A decomposição de elementos e relações está na [matriz de rastreabilidade C4 N1](matriz-de-rastreabilidade-c4-n1.md); a validação remota de renderização é evidência de legibilidade/sintaxe do artefato, não de disponibilidade ou uso produtivo dos sistemas externos.
+
+## Rastreabilidade do C4 Nível 2 — Passo 19
+
+O C4 N2 também reutiliza `EV-HEAD-001..030`, sem fabricar novos fatos primários. Os 7 containers e 12 relações estão detalhados na [matriz de rastreabilidade C4 N2](matriz-de-rastreabilidade-c4-n2.md). A distinção entre Compose de referência e produção permanece explícita.

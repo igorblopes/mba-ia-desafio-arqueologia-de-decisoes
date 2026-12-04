@@ -44,7 +44,8 @@
 | 16 | Elaboração do HLD e preparação dos diagramas C4 | Concluído | ../../HLD.md |
 | 17 | Validação do HLD contra código e ADRs | Concluído | auditoria/relatorio-de-validacao-do-hld.md |
 | 18 | Elaboração e validação do C4 Nível 1 — Contexto | Concluído com bloqueio operacional local | c4/horalis-c1.puml |
-| 19 | Elaboração e validação do C4 Nível 2 — Containers | Próximo passo autorizado | — |
+| 19 | Elaboração e validação do C4 Nível 2 — Containers | Concluído com bloqueio operacional local | c4/horalis-c2.puml |
+| 20 | Elaboração e validação do C4 Nível 3 — Componentes | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -61,4 +62,13 @@
 - Renderização remota: PASS via Kroki/PlantUML; inspeção visual PASS.
 - Validação local PlantUML: BLOCKED; Java não instalado e daemon Docker indisponível.
 - C2/C3: não produzidos, conforme escopo do passo.
+- Estado de homologação: INCOMPLETO até reexecução local do comando obrigatório em ambiente habilitado.
+
+## Atualização do Passo 19
+
+- C4 Nível 2: elaborado com 7 containers, 2 atores, 4 sistemas externos e 12 relações.
+- Cobertura de containers, relações e protocolos: 100%; sem elementos indevidos identificados.
+- Renderização remota do C2 e regressão remota do C1: PASS; inspeção visual PASS.
+- Validação local PlantUML/Docker: BLOCKED; Java ausente e daemon Docker indisponível.
+- Container selecionado para o Nível 3: `app` — Aplicação web/API.
 - Estado de homologação: INCOMPLETO até reexecução local do comando obrigatório em ambiente habilitado.

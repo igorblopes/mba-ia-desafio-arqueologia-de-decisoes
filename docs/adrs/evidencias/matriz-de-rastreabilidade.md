@@ -69,3 +69,7 @@ As 12 afirmações `HLD-001..012` estão detalhadas em [matriz-de-rastreabilidad
 ## Rastreabilidade do C4 Nível 1 — Passo 18
 
 O diagrama `docs/c4/horalis-c1.puml` é rastreado em detalhe na [matriz específica do C4 N1](matriz-de-rastreabilidade-c4-n1.md). Todos os elementos e as sete relações apontam para evidências `EV-HEAD-*`, HLD e ADRs aplicáveis; nenhum elemento foi promovido a partir de uma suposição operacional.
+
+## Rastreabilidade do C4 Nível 2 — Passo 19
+
+O diagrama `docs/c4/horalis-c2.puml` é rastreado na [matriz específica do C4 N2](matriz-de-rastreabilidade-c4-n2.md). A matriz cobre os sete containers, os atores herdados, os sistemas externos, os protocolos e as relações internas/externas.

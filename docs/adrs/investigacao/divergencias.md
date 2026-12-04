@@ -30,3 +30,7 @@ DIV-001 e DIV-003 permanecem pendentes por ausência de evidência definitiva so
 ## Auditoria de contexto C4 — Passo 18
 
 Nenhuma nova divergência factual foi criada. O diagrama preserva as limitações já registradas: o consumidor móvel não está no repositório, S3/WhatsApp/Twilio/Sentry dependem de configuração e a topologia produtiva não é inferida a partir do Compose. A tentativa remota inicial com URL mal codificada foi descartada como falha de ferramenta, não como evidência sobre a arquitetura; a renderização foi repetida por endpoint que aceita o texto PlantUML diretamente.
+
+## Auditoria de containers C4 — Passo 19
+
+Nenhuma nova divergência factual foi criada. A única ressalva de modelagem é a natureza do S3: o Compose confirma `adobe/s3mock` como serviço da topologia de referência, enquanto a produção e a propriedade operacional do armazenamento permanecem desconhecidas. O C4 N2 registra essa distinção sem inferir implantação produtiva.

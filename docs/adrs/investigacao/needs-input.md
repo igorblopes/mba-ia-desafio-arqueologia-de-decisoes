@@ -26,6 +26,9 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 | NI-014 | Execução local de `java -jar plantuml.jar -tsvg docs/c4/horalis-c1.puml` | Java ausente no ambiente | Executar em ambiente com Java/PlantUML | Bloqueada operacionalmente |
 | NI-015 | Validação por Docker PlantUML | daemon Docker indisponível | Reexecutar quando o daemon estiver disponível | Bloqueada operacionalmente |
 
+| NI-016 | Topologia e ownership produtivo do S3 | Apenas Compose/S3Mock está versionado | Confirmar ambiente de implantação | Pendente |
+| NI-017 | Configuração efetiva dos provedores de mensagens | `.env.example` usa drivers `log` | Confirmar configuração e observabilidade externa | Pendente |
+
 ## Resultado da auditoria epistemológica — Passo 12
 
 Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.

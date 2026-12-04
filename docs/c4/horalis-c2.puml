@@ -1,0 +1,44 @@
+@startuml horalis-c2
+
+' C4 Nível 2 — Containers da arquitetura atual da Horalis
+' Referência arquitetural: HEAD_COMMIT=89ba715711ffdee5c84a49b252d315845ce307cb
+' BASE_COMMIT=683762ff17c93179b597bb06c703a80d82d82d06
+
+!include <C4/C4_Container>
+
+LAYOUT_LEFT_RIGHT()
+SHOW_LEGEND()
+
+title Container Diagram — Horalis
+
+Person(ator_clinica, "Usuário da clínica", "Opera o painel web de agenda, pacientes, profissionais, anexos e lista de espera.")
+Person(ator_paciente, "Paciente", "Autentica e consulta ou gerencia agendamentos por uma interface cliente.")
+System_Ext(consumidor_api, "Aplicativo ou consumidor externo da API", "Cliente externo da API REST v1; sua implementação não está no repositório.")
+System_Ext(whatsapp, "WhatsApp Cloud", "Provedor externo de mensagens template.")
+System_Ext(twilio, "Twilio SMS", "Provedor externo de mensagens SMS.")
+System_Ext(sentry, "Sentry", "Serviço opcional de erros e tracing quando o DSN está configurado.")
+
+System_Boundary(horalis, "Horalis") {
+    Container(nginx, "Proxy web", "Nginx 1.27.5 Alpine", "Recebe HTTP e encaminha requisições web/API ao PHP-FPM; serve arquivos públicos.")
+    Container(app, "Aplicação web/API", "Laravel 10.50.3 / PHP-FPM 8.2", "Monólito que expõe painel web e API v1, executa regras de domínio, autenticação, tenancy, persistência e integrações.")
+    Container(worker, "Worker de filas", "PHP 8.2 / Laravel queue:work", "Consome as filas Redis e executa jobs de lembretes com retries, fallback e integração com provedores.")
+    Container(scheduler, "Scheduler", "PHP 8.2 / Laravel schedule:work", "Executa o agendamento periódico e dispara o enfileiramento de lembretes.")
+    ContainerDb(postgres, "Banco relacional", "PostgreSQL 16.15", "Persiste tenants, usuários, pacientes, agenda, anexos, tokens e demais dados relacionais.")
+    ContainerDb(redis, "Cache, sessão e filas", "Redis 7.2.16 / Predis", "Mantém sessões e cache e transporta as filas Redis, incluindo a fila notificacoes.")
+    ContainerDb(s3, "Armazenamento de anexos", "S3 compatível; S3Mock 4.7 no Compose", "Armazena arquivos de anexos e permite URLs temporárias via Flysystem S3.")
+}
+
+Rel(ator_clinica, nginx, "Opera o painel web", "HTTP")
+Rel(ator_paciente, nginx, "Consulta horários e gerencia agendamentos", "HTTPS/JSON — API v1")
+Rel(consumidor_api, nginx, "Consome autenticação e recursos de agendamento", "HTTPS/JSON — API v1")
+Rel(nginx, app, "Encaminha requisições PHP", "FastCGI — app:9000")
+Rel(app, postgres, "Consulta e persiste dados", "PDO/PostgreSQL")
+Rel(app, redis, "Usa cache, sessão e despacha jobs", "Redis/Predis")
+Rel(app, s3, "Armazena anexos e solicita URLs temporárias", "S3/Flysystem — HTTP")
+Rel(scheduler, redis, "Enfileira lembretes periodicamente", "Redis queue")
+Rel(worker, redis, "Consome filas notificacoes/default", "Redis queue")
+Rel(worker, whatsapp, "Solicita envio de templates", "HTTPS — Graph API")
+Rel(worker, twilio, "Solicita envio de SMS", "HTTPS — Twilio/form + Basic Auth")
+Rel(app, sentry, "Envia erros e tracing quando configurado", "Sentry SDK/HTTPS")
+
+@enduml

@@ -24,3 +24,7 @@ No Passo 11, nenhuma nova ocorrência foi identificada após a revisão prelimin
 ## Passo 18
 
 Nenhum novo erro de investigação foi identificado. Uma tentativa inicial de renderização remota usou uma URL PlantUML mal codificada e retornou a mensagem do servidor; ela foi reconhecida como falha de ferramenta, descartada como evidência e substituída por renderização via endpoint POST do Kroki. O PNG válido foi inspecionado visualmente.
+
+## Passo 19
+
+Nenhum erro real de investigação foi identificado. A classificação do S3 como container C4 foi mantida porque o serviço S3Mock está explicitamente no Compose e no HLD; a ressalva sobre produção desconhecida foi registrada em divergências e Needs Input. Não foram criados containers para jobs, classes ou volumes.

@@ -25,3 +25,9 @@ O catálogo está pronto para os níveis 1, 2 e 3; os diagramas oficiais não s�
 O C4 Nível 1 foi materializado em `docs/c4/horalis-c1.puml`. O contexto aprovado é: Horalis como sistema em escopo; usuário da clínica e paciente como atores; consumidor externo da API, WhatsApp Cloud, Twilio SMS, armazenamento S3 compatível e Sentry opcional como sistemas externos. As relações e seus protocolos estão detalhados no [catálogo de contexto C4](catalogo-de-contexto-c4.md) e na [matriz de rastreabilidade C4](../evidencias/matriz-de-rastreabilidade-c4-n1.md).
 
 A renderização remota foi validada visualmente. A validação local por `java -jar plantuml.jar` não foi executada por indisponibilidade de Java/Docker; essa limitação não foi convertida em evidência de produção.
+
+## Atualização — Passo 19
+
+O catálogo de containers C4 foi consolidado em [catalogo-de-containers-c4.md](catalogo-de-containers-c4.md). Os sete containers confirmados no HEAD são Nginx, aplicação web/API, worker, scheduler, PostgreSQL, Redis e S3/S3Mock. O worker e o scheduler são unidades de execução separadas no Compose, embora compartilhem imagem e código com a aplicação.
+
+O container principal para expansão no Nível 3 é `app`. Controllers, models, jobs individuais, volumes e bibliotecas foram mantidos fora do nível de containers.

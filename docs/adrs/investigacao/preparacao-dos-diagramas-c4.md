@@ -41,3 +41,9 @@ Os elementos de contexto, containers e componentes foram validados contra o HLD 
 O diagrama oficial foi produzido em [`docs/c4/horalis-c1.puml`](../../c4/horalis-c1.puml), usando `!include <C4/C4_Context>` e mantendo o limite de escopo no nível de contexto. O catálogo resultante contém um sistema em escopo, dois atores, cinco sistemas externos e sete relações direcionadas.
 
 O render remoto via Kroki/PlantUML foi concluído com sucesso e a saída PNG foi inspecionada visualmente. A execução local do comando PlantUML exigido permanece bloqueada porque Java não está instalado e o daemon Docker não está disponível. C2 e C3 não foram criados neste passo.
+
+## Resultado do Passo 19 — C4 Nível 2
+
+O diagrama [`docs/c4/horalis-c2.puml`](../../c4/horalis-c2.puml) expande Horalis em sete containers confirmados no HEAD: Nginx, aplicação web/API, worker, scheduler, PostgreSQL, Redis e armazenamento S3/S3Mock. O inventário completo está no [catálogo de containers](catalogo-de-containers-c4.md).
+
+O container `app` foi selecionado para o C4 Nível 3. A validação remota e a inspeção visual passaram; a validação local segue bloqueada por Java/Docker indisponíveis. O C4 Nível 3 não foi produzido.
