@@ -38,3 +38,7 @@ Todas são preliminares, sem numeração/status definitivo de ADR.
 | DEC-CAND-013 | Ajustes de timeout/tries/backoff | Implementação a revisar | Pode ser evolução localizada de resiliência |
 | DEC-CAND-014 | Entrypoint aguarda banco, migrate/seed e marker | Implementação corroborada; possivelmente operacional | Não promove automaticamente a ADR |
 | DEC-CAND-016 | Serviço de disponibilidade adotado por API | Corroborada como refatoração estrutural | Benefício de desempenho não demonstrado |
+
+## Resultado dos 3 Es — Passo 9
+
+O resultado completo está em [classificacao-dos-3-es.md](classificacao-dos-3-es.md). Foram selecionadas 12 candidatas para avançar, 3 com Needs Input; 4 foram descartadas pelos 3 Es. Nenhum status oficial de ADR foi atribuído.

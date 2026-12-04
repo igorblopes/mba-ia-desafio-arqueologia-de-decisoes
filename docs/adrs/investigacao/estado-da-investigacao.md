@@ -1,19 +1,19 @@
 # Estado da investigação
 
-- Etapa atual: Passo 8 concluído; classificação arquitetural pelos 3 Es é a próxima investigação.
+- Etapa atual: Passo 9 concluído; reconstrução do ciclo de vida e relações é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.
 - Evidências catalogadas: 90 (31 documentais + 21 do histórico Git + 38 de código).
 - Afirmações rastreáveis: 15.
-- Candidatas identificadas: 16; aprovadas 0; descartadas 0; 1 candidata a descarte técnico (DEC-CAND-011).
+- Candidatas identificadas: 16; aprovadas para ADR 9; aprovadas com Needs Input 3; descartadas pelos 3 Es 4.
 - Divergências: 4.
 - Needs Input preliminares: 9.
 - Relações candidatas: 5.
 - Erros reais da IA registrados: 0.
 - Commits inventariados: 163/163 (100%), do root até o BASE_COMMIT.
 - Investigações de código: 13/13 realizadas; evidências EV-COD-001..038.
-- Candidatas consolidadas: 16 fichas; suficiência avaliada sem aplicação conclusiva dos 3 Es.
-- Próxima atividade autorizada: classificação arquitetural pelos 3 Es no Passo 9.
+- Candidatas consolidadas: 16 fichas; regra dos 3 Es aplicada individualmente.
+- Próxima atividade autorizada: reconstrução do ciclo de vida e relações no Passo 10.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -25,7 +25,8 @@
 | 6 | Histórico Git | Concluído | investigacao/analise-do-historico-git.md |
 | 7 | Engenharia reversa | Concluído | investigacao/analise-de-engenharia-reversa.md |
 | 8 | Cruzamento e matriz de evidências | Concluído | investigacao/consolidacao-das-evidencias.md |
-| 9 | Candidatos e 3 Es | Pendente | — |
+| 9 | Classificação pelos 3 Es | Concluído | investigacao/relatorio-de-classificacao-arquitetural.md |
+| 10 | Ciclo de vida e relações | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |

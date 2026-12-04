@@ -48,3 +48,11 @@ Linha exclusivamente documental; não consolida cronologia Git nem vigência atu
 | EVT-COD-006 | 2022-05/06 | INV-COD-008/009 | CPF consultável diretamente e schemas | CPF cifrado/hash + tabelas public com tenant | EV-COD-021..028 | Persistência e isolamento alterados |
 | EVT-COD-007 | 2023-05/06 | INV-COD-010 | Busca relacional | experimento Scout/Meili | EV-COD-029..031 | Experimento removido do estado final |
 | EVT-COD-008 | 2025-01/02 | INV-COD-012 | Cálculo nos controllers | serviço `Disponibilidade` | EV-COD-035/036 | Responsabilidade centralizada |
+
+## Classificação arquitetural
+
+| Evento | Resultado |
+|---|---|
+| Passo 9 | 12 candidatas elegíveis para futura ADR; 3 com Needs Input; 4 descartadas pelos 3 Es |
+| Descartes | DEC-CAND-007, 011, 013, 014; detalhes em `candidatos-descartados.md` |
+| Elegíveis | DEC-CAND-001, 002, 003, 004, 005, 006, 008, 009, 010, 012, 015, 016 |
