@@ -16,9 +16,10 @@ O postmortem registra problemas operacionais em muitos schemas, incluindo estado
 
 ## Opções consideradas
 
-- **Manter schema por clínica:** mecanismo anterior.
-- **Schema público com `tenant_id` e escopo global:** opção escolhida.
-- Outras opções de tenancy aparecem na ata, mas seus detalhes não são reproduzidos além do que a fonte registra.
+- **Manter schemas e paralelizar migrations:** descartada porque reduz o tempo, mas mantém crescimento com o número de clínicas e estado misto durante deploy; o paralelismo também pressiona o banco.
+- **Banco por clínica:** descartada por agravar a operação de migrations e a gestão/custo de conexões.
+- **Schema único com RLS PostgreSQL:** descartada pelo risco de contexto de clínica herdado em conexões reutilizadas e pela falta de experiência do time com políticas RLS.
+- **Schema público com `tenant_id` e escopo global:** escolhida para executar a migration uma única vez e eliminar o estado misto entre schemas. A ata condiciona a transição à proteção dos dados sensíveis.
 
 ## Decisão
 
@@ -61,7 +62,7 @@ Substituir o isolamento por schema por tabelas no schema público, adicionar `te
 
 ## Divergências entre fontes
 
-A ata contemporânea não registra economia como motivo, enquanto Slack posterior associa a mudança a economia de RDS. Ambas são preservadas; a motivação econômica permanece divergente.
+A ata de 20/05/2022 afirma explicitamente que a economia potencial não foi motivo da escolha: o motivo foi resolver o tempo e o estado misto do deploy. O Slack de 17/10/2023 associa retrospectivamente a unificação à economia de RDS. Para reconstruir a motivação original, esta ADR adota a ata, por ser contemporânea à deliberação, registrar as alternativas e distinguir expressamente motivo e efeito colateral. O relato posterior permanece como evidência de uma interpretação retrospectiva/benefício relatado, sem substituir a justificativa original ou comprovar economia medida.
 
 ## Needs Input
 

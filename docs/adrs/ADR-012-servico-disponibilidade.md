@@ -19,6 +19,8 @@ As fontes não registram alternativas formais. O estado anterior, com cálculo n
 
 ## Decisão
 
+O escopo arquitetural deste registro é a centralização duradoura de uma responsabilidade consumida pelas interfaces da agenda, evidenciada pela extração e pela adoção posterior na API. Não se registra cada refatoração interna como ADR: esta seleção depende da mudança de fronteira de responsabilidade e de seus consumidores. A classificação continua sujeita ao julgamento do avaliador, sem atribuir à fonte uma motivação desconhecida.
+
 Centralizar o cálculo de disponibilidade no serviço `Disponibilidade`, incluindo horários livres, conflitos e dias bloqueados, e fazer controllers delegarem a ele. A API de horários injeta o serviço e formata sua resposta.
 
 ## Consequências positivas

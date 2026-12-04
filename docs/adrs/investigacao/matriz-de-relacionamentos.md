@@ -1,5 +1,7 @@
 # Matriz de relacionamentos
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](../auditoria/revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 | Relação | Origem | Tipo | Destino | Evidências | Reciprocidade/metadado |
 |---|---|---|---|---|---|
 | REL-001 | DEC-CAND-009 | `supersedes` | DEC-CAND-002 | EV-ATA-003/004, EV-GIT-014/015, EV-COD-024..028 | Destino `superseded by`; ADR-002/010 |

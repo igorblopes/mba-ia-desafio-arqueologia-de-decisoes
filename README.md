@@ -14,7 +14,7 @@ Foram investigados: rastros em `contexto/`, `docs/ARQUITETURA.md` e postmortems;
 | `HEAD_COMMIT` arquitetural | `89ba715711ffdee5c84a49b252d315845ce307cb` | Retrato as-is investigado |
 | Fork | `https://github.com/igorblopes/mba-ia-desafio-arqueologia-de-decisoes` | Entrega documentada |
 
-Limites: o aplicativo mobile não está no repositório; produção, HA, autoscaling, execução de migrações, uso efetivo dos provedores e métricas não foram presumidos; Java e Docker não estavam disponíveis para a validação local final.
+Limites: o aplicativo mobile não está no repositório; produção, HA, autoscaling, execução de migrações, uso efetivo dos provedores e métricas não foram presumidos; a validação foi repetida com Java portátil, conforme o relatório de correção dos gaps.
 
 ## 2. Principais resultados
 
@@ -22,12 +22,12 @@ Limites: o aplicativo mobile não está no repositório; produção, HA, autosca
 |---|---:|
 | ADRs reconstruídas | 12 |
 | Candidatos avaliados / descartados | 16 / 4 |
-| Afirmações rastreadas | 36 |
+| Afirmações rastreadas | 37 |
 | Evidências únicas | 120 |
 | Seções do HLD | 10 |
 | Diagramas C4 | 3 |
-| Sessões / prompts registrados | 24 / 24 |
-| Erros reais da IA registrados | 6 |
+| Sessões / prompts registrados | 25 / 25 |
+| Erros reais da IA registrados | 7 |
 
 A Horalis atual é um monólito Laravel/PHP-FPM com painel web e API v1, Nginx, worker e scheduler separados operacionalmente, PostgreSQL, Redis e armazenamento S3 compatível. O container `app` foi detalhado em dez componentes no C3.
 
@@ -88,7 +88,7 @@ Os briefs integrais e logs privados não foram arquivados no repositório; os tr
 
 ## 6. Erros reais da IA identificados e corrigidos
 
-Os seis erros estão no [registro de erros](docs/adrs/auditoria/registro-de-erros-da-ia.md). Dois selecionados:
+Os sete erros estão no [registro de erros](docs/adrs/auditoria/registro-de-erros-da-ia.md). Dois selecionados:
 
 ### ERRO-001 — Contagem de evidências
 
@@ -139,7 +139,7 @@ java -version
 java -jar plantuml.jar -checkonly "docs/c4/*.puml"
 ```
 
-O código esperado é 0. Nesta execução, Java não estava instalado e o Docker não tinha daemon disponível; os comandos locais permanecem bloqueados. Kroki/PlantUML processou os três diagramas com HTTP 200 e as imagens foram inspecionadas.
+Validação repetida com Temurin JRE 21.0.13.1+2 e PlantUML 1.2026.10: os três arquivos individualmente e o comando global retornaram código 0. Os includes C4 são resolvidos pela biblioteca distribuída no JAR. Java pode ser instalado ou extraído de um runtime portátil oficial; coloque seu executável no PATH e execute os comandos acima. O JAR pode ser obtido nas [releases oficiais](https://github.com/plantuml/plantuml/releases). Binários e imagens de teste ficam fora da entrega.
 
 A execução da aplicação não é necessária para os critérios e não foi tratada como validação de produção.
 
@@ -150,7 +150,7 @@ A execução da aplicação não é necessária para os critérios e não foi tr
 - produção, HA, autoscaling, ownership/buckets S3 e entrega efetiva de provedores não comprovados;
 - execução de migrations, métricas, tracing e políticas externas desconhecidos;
 - versão exata do modelo, prompts integrais e revisão humana formal não arquivados;
-- validação local PlantUML/Docker pendente.
+- cobertura da lista interna e julgamento final dependem do avaliador; isso não constitui ausência de documentação local.
 
 Veja [Divergências](docs/adrs/investigacao/divergencias.md), [Needs Input](docs/adrs/investigacao/needs-input.md) e os [relatórios de auditoria](docs/adrs/auditoria/).
 
@@ -179,4 +179,4 @@ docs/
 
 ## 14. Status da entrega
 
-ADRs, índice, HLD, C4, rastreabilidade e auditorias finais estão documentados. O status permanece **INCOMPLETO** porque a validação PlantUML está bloqueada, a baseline auditada não foi publicada no fork e critérios obrigatórios permanecem não verificados. Nenhuma aprovação definitiva foi declarada.
+Os gaps documentais identificados foram corrigidos e os três diagramas passaram na compilação PlantUML individual e global. Consulte a [revalidação dos gaps](docs/adrs/auditoria/revalidacao-dos-gaps.md), que substitui os pareceres locais anteriores nos itens corrigidos. A publicação das correções e a avaliação externa permanecem etapas distintas. Logs integrais, versão exata do modelo e revisão humana formal não são exigências adicionais do enunciado.

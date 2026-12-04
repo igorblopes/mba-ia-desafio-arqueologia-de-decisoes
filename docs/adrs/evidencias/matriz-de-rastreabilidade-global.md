@@ -1,5 +1,7 @@
 # Matriz de rastreabilidade global — Passo 22
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](../auditoria/revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 | Categoria | Total identificado | Total rastreado | Pendências | Cobertura | Resultado |
 |---|---:|---:|---|---:|---|
 | Evidências | 120 IDs únicos | 120 no catálogo/matrizes | Validação semântica varia por afirmação | 100% referencial | PASS com limitações registradas |

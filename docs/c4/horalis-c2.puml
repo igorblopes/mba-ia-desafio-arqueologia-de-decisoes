@@ -9,6 +9,7 @@
 LAYOUT_LEFT_RIGHT()
 SHOW_LEGEND()
 
+' Transporte de entrada comprovado: HTTP no Compose/Nginx; TLS externo não demonstrado.
 title Container Diagram — Horalis
 
 Person(ator_clinica, "Usuário da clínica", "Opera o painel web de agenda, pacientes, profissionais, anexos e lista de espera.")
@@ -30,8 +31,8 @@ System_Boundary(horalis, "Horalis") {
 ContainerDb_Ext(s3, "Armazenamento de anexos", "S3 compatível; S3Mock 4.7 no Compose", "Dependência de armazenamento de arquivos; a propriedade e a topologia produtivas não são comprovadas.")
 
 Rel(ator_clinica, nginx, "Opera o painel web", "HTTP")
-Rel(ator_paciente, nginx, "Consulta horários e gerencia agendamentos", "HTTPS/JSON — API v1")
-Rel(consumidor_api, nginx, "Consome autenticação e recursos de agendamento", "HTTPS/JSON — API v1")
+Rel(ator_paciente, nginx, "Consulta horários e gerencia agendamentos", "HTTP/JSON — API v1")
+Rel(consumidor_api, nginx, "Consome autenticação e recursos de agendamento", "HTTP/JSON — API v1")
 Rel(nginx, app, "Encaminha requisições PHP", "FastCGI — app:9000")
 Rel(app, postgres, "Consulta e persiste dados", "PDO/PostgreSQL")
 Rel(app, redis, "Usa cache, sessão e despacha jobs", "Redis/Predis")

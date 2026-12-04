@@ -1,5 +1,11 @@
 # Estado da investigação
 
+## Estado corrente após revisão corretiva
+
+Gaps corrigidos em ADRs, índice, HLD e protocolos C4. O grafo tem 10 relações normalizadas. PlantUML individual e global executado com Java portátil, código 0. Há 25 sessões/prompts e 7 erros reais registrados. O relatório vigente para esses itens é [revalidação dos gaps](../auditoria/revalidacao-dos-gaps.md). A publicação das novas correções permanece separada da verificação local.
+
+Os registros abaixo preservam snapshots das etapas anteriores; não substituem esta atualização.
+
 - Etapa atual: Passo 17 concluído; elaboração do C4 Nível 1 é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.

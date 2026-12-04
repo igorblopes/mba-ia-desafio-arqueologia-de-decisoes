@@ -1,5 +1,7 @@
 # Registro de não conformidades — Passo 28
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 | ID | Severidade | Problema | Evidência | Correção/ação | Resultado |
 |---|---|---|---|---|---|
 | NC-028-001 | Alta | Compilação oficial PlantUML não verificada | Java ausente; Docker sem daemon; E07 bloqueada | Preparar ambiente com Java/PlantUML e repetir C1/C2/C3/global | Aberta; bloqueia publicação |

@@ -1,5 +1,7 @@
 # Relatório de homologação em clone limpo — Passo 26
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 ## 1. Resumo executivo
 
 Foi criado um clone completamente novo da versão candidata local usando `git clone --no-local`. O clone reproduziu exatamente o commit `545068111244d0af3a76aa12f665c07a47cdec4c`, preservou o histórico completo e disponibilizou todos os entregáveis documentais. A homologação não foi concluída porque o requisito obrigatório de compilação PlantUML não pôde ser executado: Java está ausente e o Docker não possui daemon funcional. Também não foi possível confirmar a mesma versão no fork remoto, que permanece em `e40f1b7`.

@@ -1,5 +1,7 @@
 # Divergências documentais
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](../auditoria/revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 | ID | Candidato | Afirmações/fontes | Fonte adotada | Justificativa | Situação |
 |---|---|---|---|---|---|
 | DIV-001 | DEC-CAND-009 | Ata 2022-05-20 diz que economia não foi motivo; Slack #geral 2023-10-17 relata economia | Nenhuma definitiva | Ata é contemporânea; Slack é retrospectivo. Preservar ambas e confirmar decisão/implementação | Pendente |

@@ -1,5 +1,7 @@
 # Relatório final de auditoria e publicação — Passo 28
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 ## Resumo executivo
 
 A auditoria final reconstruiu os critérios oficiais, revisou a cobertura arquitetural, rastreabilidade, README, registros de IA, restrições Git e resultados dos Passos 26–27. A entrega documental é consistente e não foram encontradas alterações fora do escopo. Contudo, a compilação oficial PlantUML continua não verificada e o fork remoto não contém o estado auditado. Como a publicação exige todos os gates aplicáveis em `PASS`, nenhum push foi realizado.

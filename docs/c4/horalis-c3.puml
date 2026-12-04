@@ -9,6 +9,7 @@
 LAYOUT_LEFT_RIGHT()
 SHOW_LEGEND()
 
+' Transporte de entrada comprovado: HTTP no Compose/Nginx; TLS externo não demonstrado.
 title Component Diagram — Aplicação web/API da Horalis
 
 Person(ator_clinica, "Usuário da clínica", "Opera o painel web.")
@@ -39,8 +40,8 @@ Container_Boundary(app, "Aplicação web/API — Laravel 10 / PHP-FPM 8.2") {
 }
 
 Rel(ator_clinica, entrada, "Usa o painel web", "HTTP via Nginx")
-Rel(ator_paciente, entrada, "Autentica e gerencia agendamentos", "HTTPS/JSON — API v1 via Nginx")
-Rel(consumidor_api, entrada, "Consome a API REST v1", "HTTPS/JSON via Nginx")
+Rel(ator_paciente, entrada, "Autentica e gerencia agendamentos", "HTTP/JSON — API v1 via Nginx")
+Rel(consumidor_api, entrada, "Consome a API REST v1", "HTTP/JSON via Nginx")
 Rel(nginx, entrada, "Encaminha requisições PHP", "FastCGI")
 
 Rel(entrada, auth_tenancy, "Aplica autenticação e contexto da clínica", "Chamadas internas Laravel")

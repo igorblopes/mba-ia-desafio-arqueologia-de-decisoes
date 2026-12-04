@@ -1,5 +1,7 @@
 # Matriz final de critérios de aceite — Passo 28
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 Esta matriz foi reconstruída a partir de `docs/adrs/planejamento/analise-do-brief.md` e confrontada com a execução dos Passos 26 e 27. `PASS` significa verificação efetiva; `PENDING EXTERNAL` depende de fork/avaliador; `BLOCKED` indica requisito obrigatório não executado.
 
 | ID | Critério oficial | Origem | Evidência | Validação executada | Resultado | Status |

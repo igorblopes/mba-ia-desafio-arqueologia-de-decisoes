@@ -1,5 +1,7 @@
 # Matriz global de critérios de aceite — Passo 25
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 Legenda: `PASS` = verificado localmente; `BLOCKED` = verificação local impossibilitada; `PENDING EXTERNAL VALIDATION` = depende de avaliador, publicação ou clone limpo. A situação não representa aprovação final do desafio.
 
 | Critério ID | Requisito oficial | Entregável | Evidência | Procedimento executado | Resultado observado | Situação |

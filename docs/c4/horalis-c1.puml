@@ -9,6 +9,7 @@
 LAYOUT_LEFT_RIGHT()
 SHOW_LEGEND()
 
+' Transporte de entrada comprovado: HTTP no Compose/Nginx; TLS externo não demonstrado.
 title System Context — Horalis
 
 Person(ator_clinica, "Usuário da clínica", "Acessa o painel web para consultar agenda, pacientes, profissionais, agendamentos, anexos e lista de espera.")
@@ -23,8 +24,8 @@ System_Ext(s3, "Armazenamento S3 compatível", "Serviço externo/configurável p
 System_Ext(sentry, "Sentry", "Serviço externo opcional para receber erros e tracing quando um DSN está configurado.")
 
 Rel(ator_clinica, horalis, "Opera o painel web", "HTTP")
-Rel(ator_paciente, horalis, "Consulta horários e gerencia agendamentos", "HTTPS/JSON via API v1")
-Rel(consumidor_api, horalis, "Consome autenticação e recursos de agendamento", "HTTPS/JSON — API v1")
+Rel(ator_paciente, horalis, "Consulta horários e gerencia agendamentos", "HTTP/JSON via API v1")
+Rel(consumidor_api, horalis, "Consome autenticação e recursos de agendamento", "HTTP/JSON — API v1")
 Rel(horalis, whatsapp, "Solicita envio de lembretes template", "HTTPS — Graph API")
 Rel(horalis, twilio, "Solicita envio de lembretes SMS", "HTTPS — API Twilio")
 Rel(horalis, s3, "Armazena anexos e solicita URLs temporárias", "S3/Flysystem — HTTP")

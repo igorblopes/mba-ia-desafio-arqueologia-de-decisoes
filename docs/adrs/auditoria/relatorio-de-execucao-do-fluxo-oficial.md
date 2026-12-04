@@ -1,5 +1,7 @@
 # Relatório de execução do fluxo oficial do avaliador — Passo 27
 
+> Atualização corretiva: este documento preserva o resultado histórico da etapa. Para o estado corrigido (10 relações, link ADR-008, alternativas/divergência e PlantUML exit 0), prevalece a [revalidação dos gaps](revalidacao-dos-gaps.md). Nenhuma aprovação anterior substitui essa reexecução.
+
 ## 1. Objetivo e referência
 
 O fluxo oficial do avaliador foi recuperado do brief do Passo 27 e executado contra `545068111244d0af3a76aa12f665c07a47cdec4c`. O commit `ac509d4…`, que contém registros do Passo 26, não foi usado como substituto da baseline candidata.

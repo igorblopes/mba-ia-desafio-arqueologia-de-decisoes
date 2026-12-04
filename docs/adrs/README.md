@@ -106,6 +106,7 @@ graph TD
   A5 -. relates to .- A6
   A5 -. relates to .- A12
   A7 -. relates to .- A8
+  A7 -. relates to .- A3
   A9 -. relates to .- A10
   A10 -->|supersedes| A2
   A10 -->|depends on| A9
@@ -119,7 +120,7 @@ graph TD
 - `depends on`: a decisão de origem depende da pré-condição de destino.
 - `amends`: a decisão de origem emenda a decisão de destino.
 
-Cada par recíproco textual (`superseded by`/`supersedes` e `amended by`/`amends`) aparece uma única vez no grafo normalizado. O grafo possui 12 nós e 9 arestas conceituais, sem relações transitivas inventadas.
+Cada par recíproco textual (`superseded by`/`supersedes` e `amended by`/`amends`) aparece uma única vez no grafo normalizado. O grafo possui 12 nós e 10 arestas conceituais. A relação ADR-007–ADR-003, antes omitida, corresponde à declaração existente na ADR-007.
 
 ## Candidatos avaliados e descartados
 

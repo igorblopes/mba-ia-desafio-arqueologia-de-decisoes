@@ -17,6 +17,7 @@ O Slack registra a necessidade de uma API para o aplicativo consumidor, mantendo
 ## Opções consideradas
 
 - **API REST no monólito, versionada:** escolhida e implementada.
+- **Versão no header:** sugerida por Marcos e preterida em favor da URL, mais fácil de identificar nos logs e no roteamento, conforme a conversa de 17/02/2021. A manutenção da v1 atende clientes que podem permanecer meses sem atualizar; uma mudança incompatível deve ganhar outra versão.
 - Outras alternativas de distribuição não foram identificadas como decisões efetivamente consideradas nas fontes disponíveis.
 
 ## Decisão

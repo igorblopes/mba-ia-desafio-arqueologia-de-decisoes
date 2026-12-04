@@ -1,5 +1,11 @@
 # Registro de erros da IA
 
+## Correção posterior aos Passos 24–28
+
+| Erro ID | Evidência refutadora | Correção | Situação |
+|---|---|---|---|
+| ERRO-007 | Auditorias afirmavam 9 relações completas, mas ADR-007 declara relação com ADR-003 ausente do grafo; HLD também omitia link ADR-008 | Grafo corrigido para 10 relações, link do HLD incluído, comparação automatizada de todas as relações e links; veja revalidacao-dos-gaps.md | Corrigido |
+
 Nenhum erro real de investigação foi identificado nesta etapa. As afirmações foram conferidas contra caminhos e linhas das fontes. Não fabricar ocorrências.
 
 No Passo 6, a contagem de 163 commits, a ancestralidade do BASE_COMMIT e a ausência de merge commits foram conferidas diretamente no repositório. A classificação temática permanece explicitamente preliminar e não é tratada como decisão confirmada.

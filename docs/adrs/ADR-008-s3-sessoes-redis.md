@@ -22,6 +22,8 @@ Não há comparação documentada de outros serviços de armazenamento.
 
 ## Decisão
 
+O registro reúne a externalização do estado de instâncias, deliberada na mesma discussão do incidente com duas instâncias (Slack 10/08/2021). Anexos e sessões têm implementações separadas, mas são tratados aqui como partes dessa resposta operacional comum. Isso não equivale a duas decisões para contabilizar cobertura; cada mecanismo continua identificável nas evidências abaixo.
+
 Armazenar anexos no disco S3, gerar URLs temporárias e usar Redis para sessão/cache. O caminho do anexo inclui tenant e agendamento; um comando foi criado para migrar anexos locais.
 
 ## Consequências positivas
