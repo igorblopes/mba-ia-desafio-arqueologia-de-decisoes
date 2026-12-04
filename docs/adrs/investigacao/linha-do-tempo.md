@@ -56,3 +56,5 @@ Linha exclusivamente documental; não consolida cronologia Git nem vigência atu
 | Passo 9 | 12 candidatas elegíveis para futura ADR; 3 com Needs Input; 4 descartadas pelos 3 Es |
 | Descartes | DEC-CAND-007, 011, 013, 014; detalhes em `candidatos-descartados.md` |
 | Elegíveis | DEC-CAND-001, 002, 003, 004, 005, 006, 008, 009, 010, 012, 015, 016 |
+
+Validação do Passo 13: a sequência definitiva ADR-001..ADR-012 foi conferida em ordem não decrescente, sem alteração de datas históricas.

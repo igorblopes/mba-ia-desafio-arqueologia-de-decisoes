@@ -17,3 +17,5 @@
 
 Os arquivos foram produzidos no Passo 11. A numeração é cronológica e não inclui candidatas descartadas.
 
+Validação do Passo 13: correspondência 12/12 confirmada; nomes, caminhos e numeração permaneceram inalterados.
+

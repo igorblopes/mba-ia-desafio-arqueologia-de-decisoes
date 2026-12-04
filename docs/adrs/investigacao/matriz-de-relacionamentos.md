@@ -12,3 +12,5 @@
 
 Não foram criadas relações transitivas nem relações apenas para conectar nós isolados.
 
+Validação do Passo 13: todas as relações da matriz resolvem para ADRs existentes e correspondem ao grafo e aos metadados finais.
+

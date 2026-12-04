@@ -29,3 +29,5 @@ graph TD
 
 As arestas tracejadas representam a reciprocidade textual de `superseded by`, `amended by` ou a direção inversa de `depends on`; a matriz é a fonte normativa do grafo.
 
+Validação do Passo 13: o grafo foi comparado à matriz e às ADRs finais; não há nós ausentes, autorrelacionamentos ou ciclos inválidos.
+

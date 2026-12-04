@@ -14,3 +14,5 @@
 ## Relações oficiais preparadas — Passo 10
 
 As relações confirmadas e recíprocas estão em [matriz-de-relacionamentos.md](matriz-de-relacionamentos.md). Foram mantidas somente relações permitidas pelo enunciado: `supersedes`, `superseded by`, `amends`, `amended by`, `depends on` e `relates to`.
+
+Validação do Passo 13: 17 declarações formais e 7 relações conceituais foram conferidas contra as ADRs; reciprocidade e consistência de status aprovadas.

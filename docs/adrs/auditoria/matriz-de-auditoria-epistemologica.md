@@ -29,3 +29,5 @@ Universo auditado: 12 ADRs e 60 grupos de afirmações materiais (contexto, opç
 | Refutada/removida | 0 |
 | **Total** | **60** |
 
+Validação do Passo 13: as 12 fichas epistemológicas correspondem às 12 ADRs inventariadas; nenhuma alteração estrutural modificou seus pareceres.
+

@@ -109,3 +109,5 @@ Versão consultada: BASE_COMMIT 683762ff17c93179b597bb06c703a80d82d82d06. Os tre
 | **Total** | **90** |
 
 Todos os identificadores são únicos no catálogo. A validade referencial de hashes e caminhos Git foi verificada; a suficiência semântica é avaliada na [matriz consolidada](matriz-consolidada-de-evidencias.md) e nas fichas por candidata.
+
+Validação do Passo 13: 29 hashes, 37 caminhos históricos e 15 referências documentais citados nas ADRs foram conferidos; não houve referência inválida.

@@ -15,3 +15,5 @@
 | ADR-011 | 012 | 2023-09-12 | `Accepted` | EV-SLACK-015/016, EV-GIT-018/019 | amends ADR-004 | Entrega/retry |
 | ADR-012 | 016 | 2025-01-21 | `Accepted` | EV-GIT-020, EV-COD-035/036 | relates ADR-005 | Motivação |
 
+Validação do Passo 13: datas, status, evidências e relações da tabela coincidem com as ADRs finais; nenhuma correção foi necessária.
+
