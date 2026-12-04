@@ -15,3 +15,7 @@
 | DIV-002 | Esclarecida tecnicamente | Não é contradição temporal: schema por clínica foi substituído por tenant_id |
 | DIV-003 | Pendente operacional | Há comando de conversão/cópia e testes, mas execução e completude em produção não são comprovadas |
 | DIV-004 | Esclarecida tecnicamente | Histórico mostra mudança de comando síncrono para job/worker; código não prova toda a motivação |
+
+## Resultado da auditoria epistemológica — Passo 12
+
+DIV-001 e DIV-003 permanecem pendentes por ausência de evidência definitiva sobre motivação econômica e execução completa da conversão. DIV-002 e DIV-004 permanecem registradas como divergências históricas esclarecidas tecnicamente, sem serem apagadas.

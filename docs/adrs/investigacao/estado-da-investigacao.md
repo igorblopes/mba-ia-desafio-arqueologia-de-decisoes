@@ -9,13 +9,14 @@
 - Divergências: 4.
 - Needs Input preliminares: 9.
 - Relações candidatas: 5.
-- Erros reais da IA registrados: 2 (ERRO-001 e ERRO-002, ambos corrigidos).
+- Erros reais da IA registrados: 3 (ERRO-001..ERRO-003, todos corrigidos).
 - Commits inventariados: 163/163 (100%), do root até o BASE_COMMIT.
 - Investigações de código: 13/13 realizadas; evidências EV-COD-001..038.
 - Candidatas consolidadas: 16 fichas; regra dos 3 Es aplicada individualmente.
 - Ciclos de vida reconstruídos: 12/12; status oficiais e numeração ADR-001..ADR-012 preparados.
 - ADRs MADR produzidas: 12/12; revisão epistemológica pendente.
-- Próxima atividade autorizada: auditoria epistemológica no Passo 12.
+- Auditoria epistemológica: 12/12 ADRs auditadas; 1 correção semântica aplicada.
+- Próxima atividade autorizada: validação estrutural, cronológica e referencial no Passo 13.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -30,7 +31,8 @@
 | 9 | Classificação pelos 3 Es | Concluído | investigacao/relatorio-de-classificacao-arquitetural.md |
 | 10 | Ciclo de vida e relações | Concluído | investigacao/reconstrucao-do-ciclo-de-vida.md |
 | 11 | Elaboração das ADRs MADR | Concluído | investigacao/relatorio-de-elaboracao-das-adrs.md |
-| 12 | Auditoria epistemológica | Pendente | — |
+| 12 | Auditoria epistemológica | Concluído | auditoria/relatorio-de-auditoria-epistemologica.md |
+| 13 | Validação estrutural/cronológica/referencial | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |

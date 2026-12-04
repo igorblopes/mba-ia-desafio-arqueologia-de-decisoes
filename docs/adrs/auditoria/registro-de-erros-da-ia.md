@@ -16,3 +16,5 @@ No Passo 9, nenhuma nova classificação incorreta ou erro factual foi identific
 No Passo 10, ERRO-002 corrigiu a direção de uma relação de dependência: a unificação depende da criptografia/conversão, não o inverso. A correção foi propagada para relacionamentos, matriz, grafo, metadados e ciclos de vida.
 
 No Passo 11, nenhuma nova ocorrência foi identificada após a revisão preliminar. A auditoria epistemológica completa permanece reservada ao Passo 12.
+
+| ERRO-003 | 2026-12-04 | Codex / redação de ADR | SES-012 | ADR-011 dizia que o fallback “reduz a dependência de um único canal” | O código demonstra tentativa sequencial de outro canal, mas não mede redução de dependência ou entrega | Redação corrigida para consequência diretamente demonstrável; ficha e relatório atualizados | Baixo; precisão semântica | Corrigido |

@@ -27,7 +27,7 @@ Adicionar WhatsApp Cloud à abstração de canais, registrar `aceita_whatsapp` n
 
 - A aplicação possui um canal WhatsApp configurável com template e token.
 - O opt-in é persistido no cadastro do paciente.
-- A cadeia de fallback reduz a dependência de um único canal no fluxo implementado.
+- A cadeia de fallback oferece uma segunda tentativa de canal no fluxo implementado quando o canal anterior aceita o paciente e falha.
 
 ## Consequências negativas
 

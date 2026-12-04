@@ -24,7 +24,7 @@ Centralizar o cálculo de disponibilidade no serviço `Disponibilidade`, incluin
 ## Consequências positivas
 
 - A responsabilidade de cálculo fica em um componente compartilhável.
-- O controller da API reduz lógica de domínio e utiliza o mesmo serviço testável.
+- O controller da API delega o cálculo ao serviço compartilhado, e o caminho possui teste de feature relacionado.
 
 ## Consequências negativas
 

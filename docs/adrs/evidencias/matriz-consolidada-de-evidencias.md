@@ -45,3 +45,7 @@ Esta matriz cruza, por candidata, rastros documentais, histórico Git e código.
 - DEC-CAND-007 e DEC-CAND-015 foram separadas: AWS é uma alegação de ambiente; proxy/scheduler/healthcheck são implementações observáveis.
 - DEC-CAND-004 e DEC-CAND-012 são relacionadas por `amends`: WhatsApp amplia a abstração de canais.
 - DEC-CAND-011 não deve ser tratada como arquitetura vigente.
+
+## Auditoria epistemológica — Passo 12
+
+As correspondências de DEC-CAND-001..016 com ADR-001..ADR-012 foram auditadas contra as fontes primárias e as fichas individuais. Nenhum ID de evidência foi alterado e nenhum status de candidata foi reclassificado. A única correção semântica material foi em ADR-011: a consequência passou a descrever apenas a segunda tentativa de canal observável no fluxo.

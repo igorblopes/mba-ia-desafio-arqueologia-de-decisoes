@@ -18,3 +18,7 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 | NI-011 | DEC-CAND-007/008 | Ambiente AWS/bucket real e execução da migração de 41 mil arquivos | Código e Slack | Infraestrutura/logs não presentes no repositório | ADR/HLD | Pendente |
 | NI-012 | DEC-CAND-012/013 | Respostas dos provedores, retries e comportamento de entrega externa | Código | Observabilidade/provedor/testes de integração | ADR | Pendente |
 | NI-013 | DEC-CAND-014 | Uso do entrypoint em produção e política para migrations/seed | Código/Compose | Configuração de deploy | Fora de escopo histórico local | Pendente |
+
+## Resultado da auditoria epistemológica — Passo 12
+
+Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.

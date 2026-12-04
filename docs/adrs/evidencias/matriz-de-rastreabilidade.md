@@ -53,3 +53,7 @@ As afirmações das candidatas aprovadas estão documentadas em ADR-001..ADR-012
 | Formalmente refutadas | Nenhuma afirmação factual foi apagada; a vigência do experimento Meili foi limitada pela ausência no BASE e pelos reverts |
 | Divergentes | AF-011 permanece divergente sobre economia da unificação |
 | Needs Input | Execução de migrações, produção AWS/S3, entrega de provedores e uso produtivo do entrypoint |
+
+## Auditoria epistemológica — Passo 12
+
+As 36 afirmações rastreáveis foram rechecadas durante a auditoria das 12 ADRs. Nenhuma foi refutada ou removida. AF-034 permanece corroborada, mas sua consequência foi limitada: o código demonstra fallback sequencial, não redução mensurada de dependência nem entrega externa.
