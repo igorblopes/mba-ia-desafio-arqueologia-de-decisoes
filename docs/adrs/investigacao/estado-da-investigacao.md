@@ -50,7 +50,8 @@
 | 22 | Consolidação da rastreabilidade e registros de uso da IA | Concluído com limitações de recuperação | auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md |
 | 23 | Elaboração da documentação final e README | Concluído com limitações declaradas | README.md |
 | 24 | Auditoria adversarial das evidências e cobertura arquitetural | Concluído semanticamente com 2 gates bloqueados | auditoria/relatorio-de-auditoria-adversarial.md |
-| 25 | Validação das restrições e consistência global da entrega | Próximo passo autorizado | investigacao/transferencia-para-passo-25.md |
+| 25 | Validação das restrições e consistência global da entrega | Concluído com bloqueios operacionais/remotos explícitos | auditoria/relatorio-de-validacao-global.md |
+| 26 | Homologação em clone completamente novo | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-26.md |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -105,6 +106,17 @@
 - Correção material: README atualizado de 18/18 para 20/20 sessões/prompts no encerramento do passo; links e `git diff --check` revalidados.
 - HLD, C1, C2 e C3 permaneceram semanticamente consistentes; nenhuma ADR ou diagrama adicional precisou ser alterado.
 - Status: INCOMPLETO; validação local PlantUML, logs integrais, revisão humana formal e fontes privadas continuam indisponíveis.
+
+## Atualização do Passo 25
+
+- Integridade Git: histórico não raso, 163 commits alcançáveis no baseline, `BASE_COMMIT` ancestral e objetos verificados.
+- Restrições: nenhuma alteração em código, configuração, testes, dependências, rastros originais ou caminhos protegidos; mudanças limitadas a `README.md`, `docs/adrs/`, `docs/HLD.md` e `docs/c4/`.
+- Consistência global: ADRs, índice, grafo, HLD, C1/C2/C3, README, evidências e auditorias sem incompatibilidade semântica nova.
+- Critérios de aceite: aprovados localmente quando verificáveis; CA-C4-002 bloqueado por Java/Docker; CA-GIT-001 parcialmente dependente da publicação do fork e CA-ADR-006 dependente da lista oculta.
+- Registros operacionais após esta sessão: 21 sessões e 21 prompts; o README foi atualizado para refletir esse total.
+- Gates CG01–CG32: 30 PASS e 2 BLOCKED (PlantUML local e baseline candidata ainda não publicada).
+- Baseline candidata preparada sem autorreferência de hash; o hash final deve ser informado na resposta de execução e usado pelo Passo 26.
+- Parecer: BLOQUEADA — IMPEDIMENTOS IDENTIFICADOS. A homologação em clone limpo não foi executada.
 
 ## Atualização do Passo 20
 
