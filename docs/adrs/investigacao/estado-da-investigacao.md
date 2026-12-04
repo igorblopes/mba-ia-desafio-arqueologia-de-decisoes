@@ -55,6 +55,7 @@
 | 27 | Execução integral do fluxo oficial do avaliador | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-27.md |
 | 27 | Execução integral do fluxo oficial do avaliador | Concluído com E07 bloqueada | auditoria/relatorio-de-execucao-do-fluxo-oficial.md |
 | 28 | Auditoria final dos critérios de aceite e publicação | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-28.md |
+| 28 | Auditoria final dos critérios de aceite e publicação | Concluído com publicação bloqueada e entrega incompleta | auditoria/relatorio-final-de-auditoria.md |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -136,6 +137,14 @@
 - Foram confirmados: clone completo, histórico/ancestralidade, protected diff vazio, 12 ADRs, 29 hashes válidos, 4 descartes, HLD com 10 seções, README com 2 prompts/2 erros e links acionáveis sem quebras.
 - A disponibilidade remota do candidato permanece pendente; `origin/main` não corresponde ao `EVALUATION_COMMIT`.
 - Parecer: INCOMPLETO — E07 bloqueada e confirmação remota pendente; nenhuma aprovação definitiva foi declarada.
+
+## Atualização do Passo 28
+
+- Matriz final reconstruída com 26 critérios oficiais: 22 PASS, 1 PASS WITH LIMITATION, 2 PENDING EXTERNAL e 1 BLOCKED.
+- Gates de publicação: G02–G08 parcialmente/aprovados conforme escopo; G01, G09, G10 e G11 não PASS; G12 bloqueado pela divergência local/remota.
+- Não conformidades bloqueantes registradas: PlantUML não executado, commit auditado não publicado e homologação remota não comprovada.
+- Segurança: nenhum push foi executado nesta sessão; não foram identificados segredos ou alterações fora do escopo na inspeção local. `origin/main` avançou externamente para `b43bc89`, ainda sem os artefatos do Passo 28.
+- Parecer final: REPROVADO — ENTREGA INCOMPLETA. A publicação definitiva permanece proibida enquanto existirem critérios obrigatórios pendentes.
 
 ## Atualização do Passo 20
 
