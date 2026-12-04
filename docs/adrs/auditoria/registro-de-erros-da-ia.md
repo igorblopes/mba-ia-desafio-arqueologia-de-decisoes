@@ -9,5 +9,8 @@ No Passo 7, hashes, caminhos e estados históricos das 13 fichas foram conferido
 | Erro ID | Data | Agente | Sessão | Afirmação | Evidência refutadora | Correção | Impacto | Situação |
 |---|---|---|---|---|---|---|---|---|
 | ERRO-001 | 2026-12-04 | Codex / registro operacional | SES-008 | Estado anterior informava 87 evidências | Contagem direta do catálogo: 3 DOC + 4 ATA + 19 SLACK + 2 EMAIL + 3 PM + 21 GIT + 38 COD = 90 | Corrigidos estado, catálogo consolidado e relatório; evidências preservadas | Baixo; indicador de progresso | Corrigido |
+| ERRO-002 | 2026-12-04 | Codex / classificação de relações | SES-010 | REL-003 apontava DEC-CAND-010 como dependente de DEC-CAND-009 | E-mail DPO e ata registram criptografia/conversão como pré-condição da unificação; datas 2022-05-10 antes de 2022-05-20 | Direção corrigida para DEC-CAND-009 `depends on` DEC-CAND-010 em relações, matriz, grafo e metadados | Médio; evita relação causal invertida | Corrigido |
 
 No Passo 9, nenhuma nova classificação incorreta ou erro factual foi identificado após a auditoria adversarial. Os quatro descartes são julgamentos metodológicos fundamentados, não erros da IA.
+
+No Passo 10, ERRO-002 corrigiu a direção de uma relação de dependência: a unificação depende da criptografia/conversão, não o inverso. A correção foi propagada para relacionamentos, matriz, grafo, metadados e ciclos de vida.
