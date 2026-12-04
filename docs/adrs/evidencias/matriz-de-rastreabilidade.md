@@ -61,3 +61,7 @@ As 36 afirmações rastreáveis foram rechecadas durante a auditoria das 12 ADRs
 ## Rastreabilidade da arquitetura atual — Passo 15
 
 As conclusões as-is do HEAD estão rastreadas em `EV-HEAD-001..030`, na [matriz de evidências do HEAD](matriz-de-evidencias-do-head.md) e no [relatório de engenharia reversa](../investigacao/analise-da-arquitetura-no-head.md). A correlação histórica não foi tratada como prova de vigência: ADR-002 foi marcada como não ativa no HEAD e ADRs Accepted com dependências externas foram classificadas como confirmadas apenas no código/configuração observados.
+
+## Rastreabilidade do HLD — Passo 16
+
+As 12 afirmações `HLD-001..012` estão detalhadas em [matriz-de-rastreabilidade-do-hld.md](matriz-de-rastreabilidade-do-hld.md), sempre apontando para `EV-HEAD-*` e para as ADRs aplicáveis quando a correlação histórica é pertinente.

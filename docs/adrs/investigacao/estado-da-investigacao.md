@@ -1,6 +1,6 @@
 # Estado da investigação
 
-- Etapa atual: Passo 15 concluído; preparação do HLD é a próxima investigação.
+- Etapa atual: Passo 16 concluído; validação do HLD contra código e ADRs é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.
 - Evidências catalogadas: 90 (31 documentais + 21 do histórico Git + 38 de código).
@@ -20,7 +20,8 @@
 - Validação estrutural/cronológica/referencial: 12/12 ADRs aprovadas; 60/60 verificações PASS; 0 FAIL; 0 BLOCKED.
 - Índice, linha do tempo e grafo: concluídos; 12 nós, 9 relações normalizadas e 4 candidatos descartados documentados.
 - Engenharia reversa do HEAD: concluída; 30 evidências `EV-HEAD-001..030`, 7 containers C4 preparados, 10 componentes lógicos e matriz HLD/C4 produzidas.
-- Próxima atividade autorizada: elaboração do HLD e diagramas C4 no Passo 16.
+- HLD: elaborado em `docs/HLD.md`, com dez seções obrigatórias, 12 afirmações rastreadas, 7 containers e 10 componentes.
+- Próxima atividade autorizada: validação do HLD no Passo 17.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -39,7 +40,8 @@
 | 13 | Validação estrutural/cronológica/referencial | Concluído | auditoria/relatorio-de-validacao-das-adrs.md |
 | 14 | Índice oficial, linha do tempo e grafo de decisões | Concluído | ../README.md |
 | 15 | Engenharia reversa da arquitetura atual no HEAD | Concluído | investigacao/analise-da-arquitetura-no-head.md |
-| 16 | Elaboração do HLD e diagramas C4 | Pendente | — |
+| 16 | Elaboração do HLD e preparação dos diagramas C4 | Concluído | ../../HLD.md |
+| 17 | Validação do HLD contra código e ADRs | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |

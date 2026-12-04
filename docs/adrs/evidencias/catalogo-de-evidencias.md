@@ -120,3 +120,7 @@ Validação do Passo 13: 29 hashes, 37 caminhos históricos e 15 referências do
 | **Total catalogado** | **120** | 90 evidências históricas + 30 evidências do HEAD |
 
 As evidências `EV-HEAD-*` referem-se ao `HEAD_COMMIT` fixado no relatório do Passo 15 e não alteram os IDs históricos anteriores.
+
+## Rastreabilidade do HLD — Passo 16
+
+O HLD utiliza as evidências `EV-HEAD-001..030` por meio da [matriz de rastreabilidade do HLD](matriz-de-rastreabilidade-do-hld.md). Não foram criados novos IDs de evidência; a redação do HLD não altera o catálogo histórico.
