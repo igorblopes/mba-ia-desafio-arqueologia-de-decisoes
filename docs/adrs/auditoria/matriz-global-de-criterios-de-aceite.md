@@ -25,7 +25,7 @@ Legenda: `PASS` = verificado localmente; `BLOCKED` = verificação local impossi
 | CA-C4-003 | C1/C2/C3 atuais e consistentes | C4/HLD/HEAD | Catálogos e render remoto anterior | Auditoria semântica | Consistência aprovada; compilação local pendente | PASS |
 | CA-README-001 | Ferramentas e papéis documentados | README | Seções 3–4 | Leitura | Presentes | PASS |
 | CA-README-002 | Ordem da investigação | README | Seção 12 | Leitura | Presente | PASS |
-| CA-README-003 | Dois prompts em blocos | README/registros | PROMPT-020/021 | Contagem/leitura | Dois trechos recuperados; 21 prompts registrados no total | PASS |
+| CA-README-003 | Dois prompts em blocos | README/registros | PROMPT-020/021 | Contagem/leitura | Dois trechos recuperados; 22 prompts registrados no total após SES/PROMPT-026 | PASS |
 | CA-README-004 | Dois erros reais com evidência/correção | README/registro | ERRO-001/006 | Leitura cruzada | Dois casos demonstrados | PASS |
 | CA-README-005 | Localização e ordem de leitura | README | Seções 9 e 12 | Leitura | Presentes | PASS |
 | CA-GIT-001 | Fork/main, ancestralidade e histórico | Git/remotes | origin/upstream; 163 commits | `git log`, `merge-base`, `ls-remote` | Histórico local íntegro; remoto não contém commits candidatos | PENDING EXTERNAL VALIDATION |

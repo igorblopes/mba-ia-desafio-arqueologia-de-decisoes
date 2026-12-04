@@ -51,7 +51,8 @@
 | 23 | Elaboração da documentação final e README | Concluído com limitações declaradas | README.md |
 | 24 | Auditoria adversarial das evidências e cobertura arquitetural | Concluído semanticamente com 2 gates bloqueados | auditoria/relatorio-de-auditoria-adversarial.md |
 | 25 | Validação das restrições e consistência global da entrega | Concluído com bloqueios operacionais/remotos explícitos | auditoria/relatorio-de-validacao-global.md |
-| 26 | Homologação em clone completamente novo | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-26.md |
+| 26 | Homologação em clone completamente novo | Concluído com bloqueios PlantUML/remoto | auditoria/relatorio-de-homologacao-clone-limpo.md |
+| 27 | Execução integral do fluxo oficial do avaliador | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-27.md |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -117,6 +118,14 @@
 - Gates CG01–CG32: 30 PASS e 2 BLOCKED (PlantUML local e baseline candidata ainda não publicada).
 - Baseline candidata preparada sem autorreferência de hash; o hash final deve ser informado na resposta de execução e usado pelo Passo 26.
 - Parecer: BLOQUEADA — IMPEDIMENTOS IDENTIFICADOS. A homologação em clone limpo não foi executada.
+
+## Atualização do Passo 26
+
+- Clone independente criado fora da entrega com `git clone --no-local`; alternates e partial clone ausentes.
+- O clone reproduziu exatamente `545068111244d0af3a76aa12f665c07a47cdec4c`, com histórico não raso, 163 commits alcançáveis pelo baseline e `git fsck` sem saída.
+- Todos os entregáveis obrigatórios, 12 ADRs, evidências, relações, HLD, C4 e README foram encontrados; links acionáveis quebrados: 0.
+- PlantUML não foi executado: Java ausente e Docker sem daemon. O fork remoto permanece em `e40f1b7`, diferente do candidato local.
+- Parecer: BLOQUEADO — IMPEDIMENTO IDENTIFICADO. A reprodutibilidade local foi demonstrada, mas homologação remota e compilação C4 permanecem pendentes.
 
 ## Atualização do Passo 20
 
