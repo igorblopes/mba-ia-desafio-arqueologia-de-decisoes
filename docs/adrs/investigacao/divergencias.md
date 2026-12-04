@@ -26,3 +26,7 @@ DIV-001 e DIV-003 permanecem pendentes por ausência de evidência definitiva so
 - ADR-007 e ADR-008 são observáveis em Compose/configuração, mas o HEAD não comprova produção.
 - ADR-011 possui código de WhatsApp/fallback, porém os drivers padrão do `.env.example` são `log`; entrega externa permanece desconhecida.
 - ADR-006 possui Sanctum e tokens, mas não há política efetiva de revogação/expiração demonstrada.
+
+## Auditoria de contexto C4 — Passo 18
+
+Nenhuma nova divergência factual foi criada. O diagrama preserva as limitações já registradas: o consumidor móvel não está no repositório, S3/WhatsApp/Twilio/Sentry dependem de configuração e a topologia produtiva não é inferida a partir do Compose. A tentativa remota inicial com URL mal codificada foi descartada como falha de ferramenta, não como evidência sobre a arquitetura; a renderização foi repetida por endpoint que aceita o texto PlantUML diretamente.

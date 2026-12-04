@@ -35,3 +35,9 @@ Protocolos identificados: HTTP/JSON, HTTP Graph API, HTTP form-encoded Twilio, P
 ## Resultado da auditoria do HLD — Passo 17
 
 Os elementos de contexto, containers e componentes foram validados contra o HLD corrigido. Não houve omissão de container ou relação arquitetural; a produção dos diagramas oficiais permanece reservada ao Passo 18.
+
+## Resultado do Passo 18 — C4 Nível 1
+
+O diagrama oficial foi produzido em [`docs/c4/horalis-c1.puml`](../../c4/horalis-c1.puml), usando `!include <C4/C4_Context>` e mantendo o limite de escopo no nível de contexto. O catálogo resultante contém um sistema em escopo, dois atores, cinco sistemas externos e sete relações direcionadas.
+
+O render remoto via Kroki/PlantUML foi concluído com sucesso e a saída PNG foi inspecionada visualmente. A execução local do comando PlantUML exigido permanece bloqueada porque Java não está instalado e o daemon Docker não está disponível. C2 e C3 não foram criados neste passo.

@@ -19,6 +19,13 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 | NI-012 | DEC-CAND-012/013 | Respostas dos provedores, retries e comportamento de entrega externa | Código | Observabilidade/provedor/testes de integração | ADR | Pendente |
 | NI-013 | DEC-CAND-014 | Uso do entrypoint em produção e política para migrations/seed | Código/Compose | Configuração de deploy | Fora de escopo histórico local | Pendente |
 
+## Limitações operacionais do Passo 18
+
+| ID | Informação desconhecida | Evidência do bloqueio | Próxima ação | Situação |
+|---|---|---|---|---|
+| NI-014 | Execução local de `java -jar plantuml.jar -tsvg docs/c4/horalis-c1.puml` | Java ausente no ambiente | Executar em ambiente com Java/PlantUML | Bloqueada operacionalmente |
+| NI-015 | Validação por Docker PlantUML | daemon Docker indisponível | Reexecutar quando o daemon estiver disponível | Bloqueada operacionalmente |
+
 ## Resultado da auditoria epistemológica — Passo 12
 
 Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.

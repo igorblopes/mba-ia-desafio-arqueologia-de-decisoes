@@ -65,3 +65,7 @@ As conclusões as-is do HEAD estão rastreadas em `EV-HEAD-001..030`, na [matriz
 ## Rastreabilidade do HLD — Passo 16
 
 As 12 afirmações `HLD-001..012` estão detalhadas em [matriz-de-rastreabilidade-do-hld.md](matriz-de-rastreabilidade-do-hld.md), sempre apontando para `EV-HEAD-*` e para as ADRs aplicáveis quando a correlação histórica é pertinente.
+
+## Rastreabilidade do C4 Nível 1 — Passo 18
+
+O diagrama `docs/c4/horalis-c1.puml` é rastreado em detalhe na [matriz específica do C4 N1](matriz-de-rastreabilidade-c4-n1.md). Todos os elementos e as sete relações apontam para evidências `EV-HEAD-*`, HLD e ADRs aplicáveis; nenhum elemento foi promovido a partir de uma suposição operacional.

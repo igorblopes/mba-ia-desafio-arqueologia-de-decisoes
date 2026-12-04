@@ -1,0 +1,33 @@
+@startuml horalis-c1
+
+' C4 Nível 1 — Contexto da arquitetura atual da Horalis
+' Referência arquitetural: HEAD_COMMIT=89ba715711ffdee5c84a49b252d315845ce307cb
+' BASE_COMMIT=683762ff17c93179b597bb06c703a80d82d82d06
+
+!include <C4/C4_Context>
+
+LAYOUT_LEFT_RIGHT()
+SHOW_LEGEND()
+
+title System Context — Horalis
+
+Person(ator_clinica, "Usuário da clínica", "Acessa o painel web para consultar agenda, pacientes, profissionais, agendamentos, anexos e lista de espera.")
+Person(ator_paciente, "Paciente", "Autentica e consulta ou gerencia seus agendamentos por uma interface cliente.")
+
+System(horalis, "Horalis", "Sistema de agendamento para clínicas: oferece painel web, API de pacientes, disponibilidade, agendamentos, lembretes, anexos e isolamento por clínica.")
+
+System_Ext(consumidor_api, "Aplicativo ou consumidor externo da API", "Cliente externo que consome a API REST v1. A implementação interna deste cliente não está presente no repositório.")
+System_Ext(whatsapp, "WhatsApp Cloud", "Provedor externo para envio de mensagens template de lembrete.")
+System_Ext(twilio, "Twilio SMS", "Provedor externo para envio de SMS de lembrete.")
+System_Ext(s3, "Armazenamento S3 compatível", "Serviço externo/configurável para armazenar anexos e fornecer URLs temporárias.")
+System_Ext(sentry, "Sentry", "Serviço externo opcional para receber erros e tracing quando um DSN está configurado.")
+
+Rel(ator_clinica, horalis, "Opera o painel web", "HTTP")
+Rel(ator_paciente, horalis, "Consulta horários e gerencia agendamentos", "HTTPS/JSON via API v1")
+Rel(consumidor_api, horalis, "Consome autenticação e recursos de agendamento", "HTTPS/JSON — API v1")
+Rel(horalis, whatsapp, "Solicita envio de lembretes template", "HTTPS — Graph API")
+Rel(horalis, twilio, "Solicita envio de lembretes SMS", "HTTPS — API Twilio")
+Rel(horalis, s3, "Armazena anexos e solicita URLs temporárias", "S3/Flysystem — HTTP")
+Rel(horalis, sentry, "Envia erros e tracing quando configurado", "Sentry SDK/HTTPS")
+
+@enduml

@@ -43,7 +43,8 @@
 | 15 | Engenharia reversa da arquitetura atual no HEAD | Concluído | investigacao/analise-da-arquitetura-no-head.md |
 | 16 | Elaboração do HLD e preparação dos diagramas C4 | Concluído | ../../HLD.md |
 | 17 | Validação do HLD contra código e ADRs | Concluído | auditoria/relatorio-de-validacao-do-hld.md |
-| 18 | Elaboração e validação do C4 Nível 1 — Contexto | Pendente | — |
+| 18 | Elaboração e validação do C4 Nível 1 — Contexto | Concluído com bloqueio operacional local | c4/horalis-c1.puml |
+| 19 | Elaboração e validação do C4 Nível 2 — Containers | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -52,3 +53,12 @@
 | 14 | C4 | Pendente | — |
 | 15 | README | Pendente | — |
 | 16 | Auditoria final | Pendente | — |
+
+## Atualização do Passo 18
+
+- C4 Nível 1: concluído semanticamente, com um sistema, dois atores, cinco sistemas externos e sete relações.
+- Rastreabilidade: elementos e relações mapeados para `EV-HEAD-*`, HLD e ADRs; cobertura 100%.
+- Renderização remota: PASS via Kroki/PlantUML; inspeção visual PASS.
+- Validação local PlantUML: BLOCKED; Java não instalado e daemon Docker indisponível.
+- C2/C3: não produzidos, conforme escopo do passo.
+- Estado de homologação: INCOMPLETO até reexecução local do comando obrigatório em ambiente habilitado.

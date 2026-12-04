@@ -124,3 +124,7 @@ As evidências `EV-HEAD-*` referem-se ao `HEAD_COMMIT` fixado no relatório do P
 ## Rastreabilidade do HLD — Passo 16
 
 O HLD utiliza as evidências `EV-HEAD-001..030` por meio da [matriz de rastreabilidade do HLD](matriz-de-rastreabilidade-do-hld.md). Não foram criados novos IDs de evidência; a redação do HLD não altera o catálogo histórico.
+
+## Rastreabilidade do C4 Nível 1 — Passo 18
+
+O C4 reutiliza as evidências `EV-HEAD-001..030` e não cria novos fatos primários. A decomposição de elementos e relações está na [matriz de rastreabilidade C4 N1](matriz-de-rastreabilidade-c4-n1.md); a validação remota de renderização é evidência de legibilidade/sintaxe do artefato, não de disponibilidade ou uso produtivo dos sistemas externos.
