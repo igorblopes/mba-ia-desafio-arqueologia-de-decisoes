@@ -47,7 +47,8 @@
 | 19 | Elaboração e validação do C4 Nível 2 — Containers | Concluído com bloqueio operacional local | c4/horalis-c2.puml |
 | 20 | Elaboração e validação do C4 Nível 3 — Componentes | Concluído com bloqueio operacional local | c4/horalis-c3.puml |
 | 21 | Validação integrada dos diagramas C4 e HLD | Concluído semanticamente com bloqueio operacional local | auditoria/relatorio-de-validacao-arquitetural-integrada.md |
-| 22 | Consolidação da rastreabilidade e registros de uso da IA | Próximo passo autorizado | — |
+| 22 | Consolidação da rastreabilidade e registros de uso da IA | Concluído com limitações de recuperação | auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md |
+| 23 | Elaboração da documentação final e README | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -74,6 +75,15 @@
 - Renderização remota dos três diagramas: PASS; inspeção visual realizada.
 - Validação local e global PlantUML: BLOCKED por ausência de Java e daemon Docker.
 - Próxima atividade autorizada: consolidação da rastreabilidade e registros de uso da IA no Passo 22.
+
+## Atualização do Passo 22
+
+- Rastreabilidade global: 120 evidências, 36 afirmações, 12 ADRs, 4 candidatos descartados e 9 relações consolidados.
+- Uso da IA: 17 sessões e 17 prompts registrados; prompts integrais e logs privados não estão todos arquivados no repositório.
+- Erros reais: ERRO-001..006 preservados; ERRO-001 e ERRO-006 selecionados para o README.
+- Intervenções humanas: somente briefs/autorização sequencial são comprováveis; não há revisão humana formal registrada.
+- Material para README e transferência para Passo 23 produzidos.
+- Status: INCOMPLETO pelas limitações de recuperação dos prompts integrais/intervenções e pelas limitações técnicas já registradas.
 
 ## Atualização do Passo 20
 

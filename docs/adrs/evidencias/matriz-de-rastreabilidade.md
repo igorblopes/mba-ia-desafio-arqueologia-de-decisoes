@@ -77,3 +77,7 @@ O diagrama `docs/c4/horalis-c2.puml` é rastreado na [matriz específica do C4 N
 ## Rastreabilidade do C4 Nível 3 — Passo 20
 
 O diagrama `docs/c4/horalis-c3.puml` é rastreado na [matriz específica do C4 N3](matriz-de-rastreabilidade-c4-n3.md), cobrindo componentes, arquivos representativos, dependências internas e relações com containers/serviços externos.
+
+## Consolidação global — Passo 22
+
+A cadeia completa está consolidada na [matriz de rastreabilidade global](matriz-de-rastreabilidade-global.md) e na [matriz arquitetural integrada](matriz-de-rastreabilidade-arquitetural-integrada.md). Os relatórios derivados não são tratados como evidência independente.

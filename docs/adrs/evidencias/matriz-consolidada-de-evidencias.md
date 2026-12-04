@@ -49,3 +49,7 @@ Esta matriz cruza, por candidata, rastros documentais, histórico Git e código.
 ## Auditoria epistemológica — Passo 12
 
 As correspondências de DEC-CAND-001..016 com ADR-001..ADR-012 foram auditadas contra as fontes primárias e as fichas individuais. Nenhum ID de evidência foi alterado e nenhum status de candidata foi reclassificado. A única correção semântica material foi em ADR-011: a consequência passou a descrever apenas a segunda tentativa de canal observável no fluxo.
+
+## Consolidação global — Passo 22
+
+As 36 afirmações `AF-*` e suas evidências foram mantidas. A matriz global conecta as evidências às candidatas, ADRs, HLD e C4; fatos observados, inferências e Needs Input continuam diferenciados.

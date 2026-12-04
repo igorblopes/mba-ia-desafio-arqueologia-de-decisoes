@@ -140,3 +140,7 @@ O C4 N3 reutiliza `EV-HEAD-001..030`, sem criar fatos primários novos. Os dez c
 ## Validação integrada — Passo 21
 
 A auditoria integrada reutilizou as 30 evidências `EV-HEAD-*` e as matrizes de cada nível. A correção de fronteira do S3 é uma correção de representação, não uma nova evidência primária.
+
+## Consolidação de rastreabilidade — Passo 22
+
+Revisão global confirmou 120 identificadores únicos: 3 `EV-DOC`, 4 `EV-ATA`, 19 `EV-SLACK`, 2 `EV-EMAIL`, 3 `EV-PM`, 21 `EV-GIT`, 38 `EV-COD` e 30 `EV-HEAD`. Não foram renumeradas evidências nem criados IDs primários novos nesta etapa.

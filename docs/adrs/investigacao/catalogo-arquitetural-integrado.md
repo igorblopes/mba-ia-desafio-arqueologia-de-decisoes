@@ -23,3 +23,7 @@ Referência comum: `BASE_COMMIT=683762ff17c93179b597bb06c703a80d82d82d06`; `HEAD
 ## Interfaces e mecanismos
 
 HTTP/JSON e FastCGI entram por Nginx; Eloquent/PDO acessa PostgreSQL; Redis/Predis atende cache, sessão e filas; Flysystem usa S3; canais usam Graph API e Twilio; Handler/logging integra Sentry condicionalmente. O catálogo preserva a diferença entre serviço no Compose e topologia produtiva desconhecida.
+
+## Consolidação de processo — Passo 22
+
+Este catálogo descreve arquitetura derivada de fontes primárias e matrizes de evidências. Sessões, prompts e erros da IA são rastreados separadamente; não são elementos arquiteturais nem evidências independentes da implementação.
