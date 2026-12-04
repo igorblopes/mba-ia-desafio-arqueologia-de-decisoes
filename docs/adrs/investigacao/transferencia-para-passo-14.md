@@ -22,7 +22,7 @@
 - 12 ADRs válidas, numeradas de 001 a 012 e ordenadas cronologicamente.
 - 11 decisões vigentes (`Accepted`) e 1 decisão substituída (`ADR-002`, `Superseded`).
 - Nenhuma decisão `Rejected` ou `Deprecated` selecionada.
-- 7 relações conceituais normalizadas e 17 declarações formais, com pares recíprocos onde aplicável.
+- 9 relações conceituais normalizadas e 17 declarações formais extraídas diretamente das ADRs, com pares recíprocos onde aplicável.
 - Grafo preliminar e matrizes correspondem às ADRs finais.
 - Candidatos descartados pelos 3 Es: DEC-CAND-007, 011, 013 e 014, com justificativas preservadas nos registros do Passo 9.
 - Não produzir o README/índice definitivo nesta transferência.

@@ -15,4 +15,4 @@
 
 As relações confirmadas e recíprocas estão em [matriz-de-relacionamentos.md](matriz-de-relacionamentos.md). Foram mantidas somente relações permitidas pelo enunciado: `supersedes`, `superseded by`, `amends`, `amended by`, `depends on` e `relates to`.
 
-Validação do Passo 13: 17 declarações formais e 7 relações conceituais foram conferidas contra as ADRs; reciprocidade e consistência de status aprovadas.
+Validação do Passo 13: as declarações formais foram conferidas contra as ADRs. A consolidação do Passo 14 normalizou 17 declarações textuais em 9 relações conceituais, corrigindo a omissão de duas associações `relates to` da matriz preliminar.

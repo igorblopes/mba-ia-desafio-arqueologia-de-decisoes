@@ -1,4 +1,4 @@
-# Grafo preliminar de decisões
+# Grafo preliminar de decisões — superseded pelo grafo oficial do índice
 
 ```mermaid
 graph TD
@@ -16,8 +16,7 @@ graph TD
   A12[ADR-012 Disponibilidade]
   A10 -->|supersedes| A2
   A2 -.->|superseded by| A10
-  A9 -->|depends on| A10
-  A10 -.->|depends on| A9
+  A10 -->|depends on| A9
   A11 -->|amends| A4
   A4 -.->|amended by| A11
   A3 ---|relates to| A4
@@ -25,9 +24,12 @@ graph TD
   A12 ---|relates to| A5
   A1 ---|relates to| A2
   A5 ---|relates to| A6
+  A9 ---|relates to| A10
 ```
 
 As arestas tracejadas representam a reciprocidade textual de `superseded by`, `amended by` ou a direção inversa de `depends on`; a matriz é a fonte normativa do grafo.
 
 Validação do Passo 13: o grafo foi comparado à matriz e às ADRs finais; não há nós ausentes, autorrelacionamentos ou ciclos inválidos.
+
+No Passo 14, o README oficial normaliza os pares recíprocos em uma única aresta e inclui as relações `relates to` ADR-001/ADR-002 e ADR-009/ADR-010 que estavam declaradas nas ADRs, mas ausentes da matriz preliminar.
 

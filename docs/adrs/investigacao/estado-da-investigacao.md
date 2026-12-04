@@ -1,6 +1,6 @@
 # Estado da investigação
 
-- Etapa atual: Passo 13 concluído; elaboração do índice oficial das ADRs é a próxima investigação.
+- Etapa atual: Passo 14 concluído; engenharia reversa da arquitetura atual é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.
 - Evidências catalogadas: 90 (31 documentais + 21 do histórico Git + 38 de código).
@@ -18,7 +18,8 @@
 - Auditoria epistemológica: 12/12 ADRs auditadas; 1 correção semântica aplicada.
 - Próxima atividade autorizada: validação estrutural, cronológica e referencial no Passo 13.
 - Validação estrutural/cronológica/referencial: 12/12 ADRs aprovadas; 60/60 verificações PASS; 0 FAIL; 0 BLOCKED.
-- Próxima atividade autorizada: elaboração do índice oficial no Passo 14.
+- Índice, linha do tempo e grafo: concluídos; 12 nós, 9 relações normalizadas e 4 candidatos descartados documentados.
+- Próxima atividade autorizada: engenharia reversa da arquitetura atual no Passo 15.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -35,7 +36,8 @@
 | 11 | Elaboração das ADRs MADR | Concluído | investigacao/relatorio-de-elaboracao-das-adrs.md |
 | 12 | Auditoria epistemológica | Concluído | auditoria/relatorio-de-auditoria-epistemologica.md |
 | 13 | Validação estrutural/cronológica/referencial | Concluído | auditoria/relatorio-de-validacao-das-adrs.md |
-| 14 | Índice oficial, linha do tempo e grafo de decisões | Pendente | — |
+| 14 | Índice oficial, linha do tempo e grafo de decisões | Concluído | ../README.md |
+| 15 | Engenharia reversa da arquitetura atual no HEAD | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |

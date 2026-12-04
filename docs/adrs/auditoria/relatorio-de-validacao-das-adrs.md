@@ -156,7 +156,7 @@ As 12 ADRs receberam parecer `Aprovada` na matriz. ADR-002 é aprovada como regi
 - Caminhos históricos: 37 verificados, 37 válidos, 0 inválidos.
 - Referências documentais: 15 verificadas, 15 válidas.
 - Links: 17 verificados, 0 quebrados.
-- Relações formais: 17; relações conceituais normalizadas: 7.
+- Relações formais nas ADRs: 19; relações conceituais normalizadas: 9. A matriz preliminar foi corrigida no Passo 14 para incluir duas associações `relates to` que já constavam nas ADRs.
 - Não conformidades: 0; renomeações: 0; renumerações: 0.
 
 ## 39. Limitações e pendências
