@@ -53,6 +53,8 @@
 | 25 | Validação das restrições e consistência global da entrega | Concluído com bloqueios operacionais/remotos explícitos | auditoria/relatorio-de-validacao-global.md |
 | 26 | Homologação em clone completamente novo | Concluído com bloqueios PlantUML/remoto | auditoria/relatorio-de-homologacao-clone-limpo.md |
 | 27 | Execução integral do fluxo oficial do avaliador | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-27.md |
+| 27 | Execução integral do fluxo oficial do avaliador | Concluído com E07 bloqueada | auditoria/relatorio-de-execucao-do-fluxo-oficial.md |
+| 28 | Auditoria final dos critérios de aceite e publicação | Próximo passo autorizado, não executado | investigacao/transferencia-para-passo-28.md |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -126,6 +128,14 @@
 - Todos os entregáveis obrigatórios, 12 ADRs, evidências, relações, HLD, C4 e README foram encontrados; links acionáveis quebrados: 0.
 - PlantUML não foi executado: Java ausente e Docker sem daemon. O fork remoto permanece em `e40f1b7`, diferente do candidato local.
 - Parecer: BLOQUEADO — IMPEDIMENTO IDENTIFICADO. A reprodutibilidade local foi demonstrada, mas homologação remota e compilação C4 permanecem pendentes.
+
+## Atualização do Passo 27
+
+- O fluxo oficial foi recuperado em oito etapas e executado em segundo clone novo, separado do clone do Passo 26, contra `EVALUATION_COMMIT=545068111244d0af3a76aa12f665c07a47cdec4c`.
+- E01–E06 e E08 foram executadas; E07 — C4/PlantUML — ficou `BLOCKED` por Java ausente e Docker sem daemon.
+- Foram confirmados: clone completo, histórico/ancestralidade, protected diff vazio, 12 ADRs, 29 hashes válidos, 4 descartes, HLD com 10 seções, README com 2 prompts/2 erros e links acionáveis sem quebras.
+- A disponibilidade remota do candidato permanece pendente; `origin/main` não corresponde ao `EVALUATION_COMMIT`.
+- Parecer: INCOMPLETO — E07 bloqueada e confirmação remota pendente; nenhuma aprovação definitiva foi declarada.
 
 ## Atualização do Passo 20
 

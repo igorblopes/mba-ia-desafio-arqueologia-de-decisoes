@@ -26,7 +26,7 @@ Limites: o aplicativo mobile não está no repositório; produção, HA, autosca
 | Evidências únicas | 120 |
 | Seções do HLD | 10 |
 | Diagramas C4 | 3 |
-| Sessões / prompts registrados | 22 / 22 |
+| Sessões / prompts registrados | 23 / 23 |
 | Erros reais da IA registrados | 6 |
 
 A Horalis atual é um monólito Laravel/PHP-FPM com painel web e API v1, Nginx, worker e scheduler separados operacionalmente, PostgreSQL, Redis e armazenamento S3 compatível. O container `app` foi detalhado em dez componentes no C3.
@@ -121,7 +121,7 @@ O S3 é serviço da topologia de referência/Compose, mas externo à fronteira d
 - evidências: [`docs/adrs/evidencias/`](docs/adrs/evidencias/);
 - catálogo integrado: [catalogo-arquitetural-integrado.md](docs/adrs/investigacao/catalogo-arquitetural-integrado.md);
 - rastreabilidade global: [matriz-de-rastreabilidade-global.md](docs/adrs/evidencias/matriz-de-rastreabilidade-global.md);
-- auditorias e uso da IA: [`docs/adrs/auditoria/`](docs/adrs/auditoria/), [auditoria adversarial](docs/adrs/auditoria/relatorio-de-auditoria-adversarial.md), [validação global](docs/adrs/auditoria/relatorio-de-validacao-global.md), [homologação em clone limpo](docs/adrs/auditoria/relatorio-de-homologacao-clone-limpo.md), [evidências para README](docs/adrs/auditoria/evidencias-para-o-readme.md) e [relatório](docs/adrs/auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md).
+- auditorias e uso da IA: [`docs/adrs/auditoria/`](docs/adrs/auditoria/), [auditoria adversarial](docs/adrs/auditoria/relatorio-de-auditoria-adversarial.md), [validação global](docs/adrs/auditoria/relatorio-de-validacao-global.md), [homologação em clone limpo](docs/adrs/auditoria/relatorio-de-homologacao-clone-limpo.md), [execução do fluxo oficial](docs/adrs/auditoria/relatorio-de-execucao-do-fluxo-oficial.md), [evidências para README](docs/adrs/auditoria/evidencias-para-o-readme.md) e [relatório](docs/adrs/auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md).
 
 ## 10. Validação e reprodução
 
@@ -179,4 +179,4 @@ docs/
 
 ## 14. Status da entrega
 
-ADRs, índice, HLD, C4, rastreabilidade, auditorias, validação global e homologação independente estão documentados. O status permanece **INCOMPLETO** porque a validação PlantUML está bloqueada neste ambiente, o clone utilizado foi local (não remoto), a baseline candidata ainda não foi publicada no fork e logs integrais/intervenções humanas formais não estão disponíveis. A homologação local não equivale à aprovação final.
+ADRs, índice, HLD, C4, rastreabilidade, auditorias, validação global, homologação independente e execução do fluxo oficial estão documentados. O status permanece **INCOMPLETO** porque a validação PlantUML está bloqueada neste ambiente, o fluxo foi executado a partir de clone local (não remoto), a baseline candidata ainda não foi publicada no fork e logs integrais/intervenções humanas formais não estão disponíveis. Nenhuma aprovação definitiva foi declarada.
