@@ -8,3 +8,4 @@ No Passo 7, hashes, caminhos e estados históricos das 13 fichas foram conferido
 
 | Erro ID | Data | Agente | Sessão | Afirmação | Evidência refutadora | Correção | Impacto | Situação |
 |---|---|---|---|---|---|---|---|---|
+| ERRO-001 | 2026-12-04 | Codex / registro operacional | SES-008 | Estado anterior informava 87 evidências | Contagem direta do catálogo: 3 DOC + 4 ATA + 19 SLACK + 2 EMAIL + 3 PM + 21 GIT + 38 COD = 90 | Corrigidos estado, catálogo consolidado e relatório; evidências preservadas | Baixo; indicador de progresso | Corrigido |

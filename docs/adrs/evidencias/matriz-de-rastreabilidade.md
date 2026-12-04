@@ -38,3 +38,14 @@
 | AF-034 | WhatsApp Cloud e opt-in persistido alimentam uma cadeia com fallback SMS | Corroborada | EV-COD-032..034 | EV-SLACK-015/016 | DEC-CAND-012 | Corroborada; entrega externa desconhecida |
 | AF-035 | Disponibilidade foi extraída dos controllers e adotada pela API | Evidência direta de código | EV-COD-035/036 | — | DEC-CAND-016 | Corroborada |
 | AF-036 | Entrypoint aguarda Postgres, executa migrate/seed e sinaliza prontidão | Evidência direta de código | EV-COD-037/038 | EV-SLACK-018 | DEC-CAND-014 | Corroborada; escopo operacional |
+
+## Revisão consolidada do Passo 8
+
+| Faixa | Resultado da revisão |
+|---|---|
+| AF-001..AF-015 | Afirmações documentais preservadas; motivações permanecem limitadas ao que as fontes declaram |
+| AF-016..AF-024 | Afirmações Git validadas; associação temporal não foi promovida automaticamente a causalidade |
+| AF-025..AF-036 | Afirmações de código cruzadas com documentos/Git; consequências operacionais foram limitadas |
+| Formalmente refutadas | Nenhuma afirmação factual foi apagada; a vigência do experimento Meili foi limitada pela ausência no BASE e pelos reverts |
+| Divergentes | AF-011 permanece divergente sobre economia da unificação |
+| Needs Input | Execução de migrações, produção AWS/S3, entrega de provedores e uso produtivo do entrypoint |

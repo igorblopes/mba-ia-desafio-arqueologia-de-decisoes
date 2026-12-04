@@ -1,4 +1,4 @@
-# Catálogo de evidências documentais
+# Catálogo consolidado de evidências
 
 Versão consultada: BASE_COMMIT 683762ff17c93179b597bb06c703a80d82d82d06. Os trechos completos permanecem nas fontes.
 
@@ -94,3 +94,18 @@ Versão consultada: BASE_COMMIT 683762ff17c93179b597bb06c703a80d82d82d06. Os tre
 | EV-COD-036 | CÓDIGO | 2025-02-18 | `8cd4f7d`; HorarioController, AgendamentoController, teste | API adota serviço de disponibilidade | 016 | Verificada |
 | EV-COD-037 | CÓDIGO | 2025-03-11 | `eff7ee9`; entrypoint, aguardar-banco.php | Espera de Postgres, migrate e seed | 014 | Verificada |
 | EV-COD-038 | CÓDIGO | BASE | `683762f`; docker-compose.yml | Marker de prontidão e dependências por healthcheck | 014 | Verificada |
+
+## Normalização do Passo 8
+
+| Categoria | Quantidade |
+|---|---:|
+| EV-DOC | 3 |
+| EV-ATA | 4 |
+| EV-SLACK | 19 |
+| EV-EMAIL | 2 |
+| EV-PM | 3 |
+| EV-GIT | 21 |
+| EV-COD | 38 |
+| **Total** | **90** |
+
+Todos os identificadores são únicos no catálogo. A validade referencial de hashes e caminhos Git foi verificada; a suficiência semântica é avaliada na [matriz consolidada](matriz-consolidada-de-evidencias.md) e nas fichas por candidata.
