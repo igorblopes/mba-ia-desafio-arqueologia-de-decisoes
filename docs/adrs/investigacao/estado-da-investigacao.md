@@ -1,6 +1,6 @@
 # Estado da investigação
 
-- Etapa atual: Passo 10 concluído; elaboração das ADRs MADR é a próxima investigação.
+- Etapa atual: Passo 11 concluído; auditoria epistemológica das ADRs é a próxima investigação.
 - BASE_COMMIT: 683762ff17c93179b597bb06c703a80d82d82d06.
 - Fontes documentais inventariadas/analisadas: 8/8.
 - Evidências catalogadas: 90 (31 documentais + 21 do histórico Git + 38 de código).
@@ -14,7 +14,8 @@
 - Investigações de código: 13/13 realizadas; evidências EV-COD-001..038.
 - Candidatas consolidadas: 16 fichas; regra dos 3 Es aplicada individualmente.
 - Ciclos de vida reconstruídos: 12/12; status oficiais e numeração ADR-001..ADR-012 preparados.
-- Próxima atividade autorizada: elaboração das ADRs no formato MADR no Passo 11.
+- ADRs MADR produzidas: 12/12; revisão epistemológica pendente.
+- Próxima atividade autorizada: auditoria epistemológica no Passo 12.
 
 | Passo | Descrição | Situação | Artefato |
 |---|---|---|---|
@@ -28,7 +29,8 @@
 | 8 | Cruzamento e matriz de evidências | Concluído | investigacao/consolidacao-das-evidencias.md |
 | 9 | Classificação pelos 3 Es | Concluído | investigacao/relatorio-de-classificacao-arquitetural.md |
 | 10 | Ciclo de vida e relações | Concluído | investigacao/reconstrucao-do-ciclo-de-vida.md |
-| 11 | Elaboração das ADRs MADR | Pendente | — |
+| 11 | Elaboração das ADRs MADR | Concluído | investigacao/relatorio-de-elaboracao-das-adrs.md |
+| 12 | Auditoria epistemológica | Pendente | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |

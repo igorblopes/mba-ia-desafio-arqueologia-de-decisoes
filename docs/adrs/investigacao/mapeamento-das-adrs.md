@@ -15,5 +15,5 @@
 | ADR-011 | DEC-CAND-012 | 2023-09-12 | `docs/adrs/ADR-011-whatsapp-fallback.md` |
 | ADR-012 | DEC-CAND-016 | 2025-01-21 | `docs/adrs/ADR-012-servico-disponibilidade.md` |
 
-Os arquivos são planejados e ainda não existem. A numeração é cronológica e não inclui candidatas descartadas.
+Os arquivos foram produzidos no Passo 11. A numeração é cronológica e não inclui candidatas descartadas.
 

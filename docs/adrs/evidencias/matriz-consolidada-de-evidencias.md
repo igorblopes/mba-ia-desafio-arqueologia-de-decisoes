@@ -21,6 +21,23 @@ Esta matriz cruza, por candidata, rastros documentais, histórico Git e código.
 | DEC-CAND-015 | EV-SLACK-009/010 | EV-GIT-010 | EV-COD-014..016 | Proxy, scheduler e healthcheck foram implementados; AWS não é provada | Migração/escala relatadas documentalmente | Processos e checks separados | Suficiente para componentes operacionais; produção pendente |
 | DEC-CAND-016 | sem fonte motivacional específica | EV-GIT-020 | EV-COD-035/036 | Disponibilidade foi extraída e adotada pela API | Motivação não documentada | Responsabilidade centralizada | Suficiente para refatoração; relevância arquitetural a avaliar |
 
+## Correspondência com ADRs — Passo 11
+
+| Candidata | ADR | Arquivo | Status | Divergência | Needs Input |
+|---|---|---|---|---|---|
+| DEC-CAND-001 | ADR-001 | `docs/adrs/ADR-001-monolito-laravel-blade.md` | Accepted | — | Processo formal posterior |
+| DEC-CAND-002 | ADR-002 | `docs/adrs/ADR-002-isolamento-schema-clinica.md` | Superseded | Evolução temporal | Produção/migrations |
+| DEC-CAND-003 | ADR-003 | `docs/adrs/ADR-003-filas-lembretes.md` | Accepted | Cron→fila é temporal | Exatamente uma entrega |
+| DEC-CAND-004 | ADR-004 | `docs/adrs/ADR-004-canais-lembrete.md` | Accepted | — | Provedores |
+| DEC-CAND-005 | ADR-005 | `docs/adrs/ADR-005-api-v1.md` | Accepted | — | Mobile |
+| DEC-CAND-006 | ADR-006 | `docs/adrs/ADR-006-sanctum-api.md` | Accepted | JWT foi alternativa documental | Revogação/mobile |
+| DEC-CAND-015 | ADR-007 | `docs/adrs/ADR-007-infraestrutura-distribuida.md` | Accepted | AWS separada/descartada | Produção |
+| DEC-CAND-008 | ADR-008 | `docs/adrs/ADR-008-s3-sessoes-redis.md` | Accepted | Compose local não é produção | Migração/bucket |
+| DEC-CAND-010 | ADR-009 | `docs/adrs/ADR-009-criptografia-hash.md` | Accepted | — | Conversão/chave |
+| DEC-CAND-009 | ADR-010 | `docs/adrs/ADR-010-tenant-id-escopo-global.md` | Accepted | Economia divergente | Completude |
+| DEC-CAND-012 | ADR-011 | `docs/adrs/ADR-011-whatsapp-fallback.md` | Accepted | — | Entrega/retry |
+| DEC-CAND-016 | ADR-012 | `docs/adrs/ADR-012-servico-disponibilidade.md` | Accepted | Motivação desconhecida | Desempenho |
+
 ## Normalização
 
 - DEC-CAND-002 e DEC-CAND-009 são relacionadas por `supersedes`, não duplicatas.

@@ -14,3 +14,5 @@ No Passo 7, hashes, caminhos e estados históricos das 13 fichas foram conferido
 No Passo 9, nenhuma nova classificação incorreta ou erro factual foi identificado após a auditoria adversarial. Os quatro descartes são julgamentos metodológicos fundamentados, não erros da IA.
 
 No Passo 10, ERRO-002 corrigiu a direção de uma relação de dependência: a unificação depende da criptografia/conversão, não o inverso. A correção foi propagada para relacionamentos, matriz, grafo, metadados e ciclos de vida.
+
+No Passo 11, nenhuma nova ocorrência foi identificada após a revisão preliminar. A auditoria epistemológica completa permanece reservada ao Passo 12.

@@ -39,6 +39,10 @@
 | AF-035 | Disponibilidade foi extraída dos controllers e adotada pela API | Evidência direta de código | EV-COD-035/036 | — | DEC-CAND-016 | Corroborada |
 | AF-036 | Entrypoint aguarda Postgres, executa migrate/seed e sinaliza prontidão | Evidência direta de código | EV-COD-037/038 | EV-SLACK-018 | DEC-CAND-014 | Corroborada; escopo operacional |
 
+## Correspondência com ADRs do Passo 11
+
+As afirmações das candidatas aprovadas estão documentadas em ADR-001..ADR-012 conforme a matriz consolidada. As afirmações relativas a DEC-CAND-007, 011, 013 e 014 permanecem apenas nos registros de investigação e descarte; não foram incorporadas a ADRs.
+
 ## Revisão consolidada do Passo 8
 
 | Faixa | Resultado da revisão |

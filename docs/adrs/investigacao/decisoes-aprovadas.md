@@ -19,3 +19,5 @@ Estas são candidatas aprovadas pela regra dos 3 Es, não ADRs concluídas nem s
 
 Total selecionado: 12, dentro da faixa de 8–16. A lista interna do avaliador não está disponível; cobertura dessa lista não é declarada.
 
+As ADRs correspondentes foram redigidas no Passo 11; a auditoria epistemológica ainda está pendente.
+
