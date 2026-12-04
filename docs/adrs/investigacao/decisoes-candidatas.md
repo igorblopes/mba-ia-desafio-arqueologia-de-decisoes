@@ -20,3 +20,21 @@ Todas são preliminares, sem numeração/status definitivo de ADR.
 | DEC-CAND-014 | Entrypoint do Compose com espera/migrate/seed | 2025 | EV-SLACK-018 | Indeterminado | Pendente | Classificar |
 | DEC-CAND-015 | Infraestrutura distribuída com scheduler/health check/load balancer | 2021 | EV-GIT-010 | Indeterminado | Pendente | Separar migração AWS de componentes operacionais |
 | DEC-CAND-016 | Extração do cálculo de disponibilidade para serviço | 2025 | EV-GIT-020 | Indeterminado | Pendente | Engenharia reversa e 3 Es |
+
+## Refinamento técnico do Passo 7
+
+| Candidata | Implementação comprovada | Classificação após código | Relação/pendência |
+|---|---|---|---|
+| DEC-CAND-001 | Remoção do frontend do skeleton e permanência de views Blade | Corroborada | Motivação depende de ata |
+| DEC-CAND-002 | Schema/search_path, migrations tenant e comando de migração | Corroborada; substituída | REL-001 com DEC-CAND-009 |
+| DEC-CAND-003 | Redis, worker, job, lock e guarda no processamento | Corroborada | Garantia exatamente-uma-vez não comprovada |
+| DEC-CAND-004 | Contrato `CanalLembrete`, fábrica e fallback | Corroborada | Relacionada à fila |
+| DEC-CAND-005/006 | API v1, Sanctum, login/token e middleware | Corroborada | Separar contrato API de escolha de auth |
+| DEC-CAND-007/015 | Proxy, scheduler separado, healthcheck e Compose | Implementação corroborada; produção desconhecida | AWS não comprovada pelo código |
+| DEC-CAND-008 | S3, URL temporária, migração de arquivos e Redis session | Corroborada | Execução da migração desconhecida |
+| DEC-CAND-009/010 | tenant_id, escopo global, criptografia, hash e conversão | Corroborada; completude operacional desconhecida | Depende do cruzamento documental |
+| DEC-CAND-011 | Scout/Meilisearch introduzido e três reverts | Candidata a descarte técnico | Mecanismo ausente no BASE |
+| DEC-CAND-012 | WhatsApp Cloud, opt-in e fallback configurável | Corroborada | Entrega externa não comprovada |
+| DEC-CAND-013 | Ajustes de timeout/tries/backoff | Implementação a revisar | Pode ser evolução localizada de resiliência |
+| DEC-CAND-014 | Entrypoint aguarda banco, migrate/seed e marker | Implementação corroborada; possivelmente operacional | Não promove automaticamente a ADR |
+| DEC-CAND-016 | Serviço de disponibilidade adotado por API | Corroborada como refatoração estrutural | Benefício de desempenho não demonstrado |

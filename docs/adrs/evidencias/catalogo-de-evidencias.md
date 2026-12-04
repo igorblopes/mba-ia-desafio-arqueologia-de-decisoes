@@ -56,3 +56,41 @@ Versão consultada: BASE_COMMIT 683762ff17c93179b597bb06c703a80d82d82d06. Os tre
 | EV-GIT-019 | GIT | 2023-09-12 | 16d93d2f5ca9cd398f70e06a17c8811a35c29fab; app/Lembretes/CanalComFallback.php | WhatsApp principal, fallback e fábrica de canais | 012 | Hash/path verificados |
 | EV-GIT-020 | GIT | 2025-01/02 | e3b22522a2d372e212768e44a73b79c11eb419ce; 8cd4f7d229c8e4a459e66ae8e84114a991e2b167; app/Agenda/Disponibilidade.php | Serviço de disponibilidade e adoção pela API | 016 | Hash/path verificados |
 | EV-GIT-021 | GIT | 2025-03-11 | eff7ee971f61ade7cfebc6ad26f8ee13b0c648b4; docker/entrypoint.sh; docker/aguardar-banco.php | Entrypoint aguarda Postgres e executa migrations | 014 | Hash/path verificados |
+| EV-COD-001 | CÓDIGO | 2019-04-01 | `92b00f0`; package.json, resources/js, resources/sass, webpack.mix.js | Frontend do skeleton removido | 001 | Verificada |
+| EV-COD-002 | CÓDIGO | BASE | `683762f`; resources/views, public/css/painel.css | Views Blade permanecem e artefatos removidos não estão no estado final | 001 | Verificada |
+| EV-COD-003 | CÓDIGO | 2019-05-08 | `7a4da6a`; DefinirSchemaTenant, GerenciadorSchemas, database/migrations/tenant | Middleware e search_path por tenant | 002 | Verificada |
+| EV-COD-004 | CÓDIGO | 2019-05-10 | `797ec44`; TenantsMigrate.php | Migração de schemas por tenant | 002 | Verificada |
+| EV-COD-005 | CÓDIGO | 2022-06-28 | `827b1b7`; remoções e IdentificarTenantPorCabecalho | Substituição do caminho de schema | 002/009 | Verificada |
+| EV-COD-006 | CÓDIGO | 2020-02-12 | `e4cf1d5`; docker-compose.yml, Dockerfile, Supervisor | Redis/worker configurados | 003 | Verificada |
+| EV-COD-007 | CÓDIGO | 2020-02-17 | `d79772d`; EnfileirarLembretes.php, EnviarLembretes.php, Kernel, teste | Comando síncrono substituído por dispatch | 003 | Verificada |
+| EV-COD-008 | CÓDIGO | 2020-02-27 | `8142e75`; EnfileirarLembretes.php | Cache::add por lembrete antes do dispatch | 003 | Verificada |
+| EV-COD-009 | CÓDIGO | 2020-03-10 | `850b301`; CanalLembrete, EmailCanal, Job, provider | Contrato de canal introduzido | 004 | Verificada |
+| EV-COD-010 | CÓDIGO | 2023-09-12 | `16d93d2`; FabricaDeCanais, CanalComFallback | Seleção configurável e fallback | 004/012 | Verificada |
+| EV-COD-011 | CÓDIGO | 2021-03-02 | `4381c6b`; composer, sanctum, migration, routes | Sanctum instalado e API v1 iniciada | 005/006 | Verificada |
+| EV-COD-012 | CÓDIGO | 2021-03-04 | `e75f608`; AuthController, Paciente, routes | Login por token implementado | 006 | Verificada |
+| EV-COD-013 | CÓDIGO | BASE | `683762f`; routes/api.php | Rotas v1 protegidas por Sanctum/tenant | 005/006 | Verificada |
+| EV-COD-014 | CÓDIGO | 2021-05-11 | `69b2887`; TrustProxies | Aplicação atrás de proxy confiável | 007/015 | Verificada |
+| EV-COD-015 | CÓDIGO | 2021-06-15 | `d93c79b`; docker-compose.yml | Scheduler em serviço próprio | 015 | Verificada |
+| EV-COD-016 | CÓDIGO | 2021-06-22 | `3f8c39d`; routes/web.php, HealthTest | Health check e teste | 015 | Verificada |
+| EV-COD-017 | CÓDIGO | 2021-08-10 | `72295a3`; composer, Compose, filesystems | S3 declarado/configurado e serviço local | 008 | Verificada |
+| EV-COD-018 | CÓDIGO | 2021-08-11 | `1eec607`; ArmazenamentoAnexos, controller, config | Anexos em S3 e URL temporária | 008 | Verificada |
+| EV-COD-019 | CÓDIGO | 2021-08-12 | `220dd2e`; MigrarAnexosParaS3.php | Migração de anexos locais | 008 | Verificada |
+| EV-COD-020 | CÓDIGO | 2021-08-17 | `4e96d46`; config/cache.php, session.php | Sessões/cache em Redis | 008 | Verificada |
+| EV-COD-021 | CÓDIGO | 2022-05-10 | `1be1d22`; Paciente, Agendamento, migration | CPF/notas com criptografia de campo | 010 | Verificada |
+| EV-COD-022 | CÓDIGO | 2022-05-12 | `98ff77d`; HashCpf, PacienteController, migration | HMAC de CPF para busca | 010 | Verificada |
+| EV-COD-023 | CÓDIGO | 2022-05-17 | `1896d92`; CriptografarDadosPacientes.php | Conversão idempotente por tentativa de decrypt | 010 | Verificada |
+| EV-COD-024 | CÓDIGO | 2022-06-07 | `396964c`; TenantContext, TenantScope, BelongsToTenant | Escopo global e herança de tenant | 009 | Verificada |
+| EV-COD-025 | CÓDIGO | 2022-06-09 | `08fab1a`; migration tenant_id | Tabelas clínicas passam ao public com tenant_id | 009 | Verificada |
+| EV-COD-026 | CÓDIGO | 2022-06-14 | `f60eb60`; UnificarSchemas.php | Cópia, remapeamento de chaves e aviso sobre tokens | 009 | Verificada |
+| EV-COD-027 | CÓDIGO | 2022-06-21 | `f61f605`; IsolamentoEntreClinicasTest.php | Testes de isolamento e herança | 009 | Verificada |
+| EV-COD-028 | CÓDIGO | 2022-06-28 | `827b1b7`; middleware, models, commands, migration | Remoção do mecanismo por schema | 002/009 | Verificada |
+| EV-COD-029 | CÓDIGO | 2023-05-16 | `a08461f`; Paciente, composer, config/scout.php | Scout/Searchable introduzidos | 011 | Verificada |
+| EV-COD-030 | CÓDIGO | 2023-05-18 | `8629f57`; PacienteController | Busca Scout com filtro tenant | 011 | Verificada |
+| EV-COD-031 | CÓDIGO | 2023-06-06 | `a9de541`, `307e564`, `c99efbb` | Três reversões removem experimento | 011 | Verificada |
+| EV-COD-032 | CÓDIGO | 2023-09-05 | `174d1ba`; WhatsAppCloud, config | Cliente Cloud API com timeout | 012 | Verificada |
+| EV-COD-033 | CÓDIGO | 2023-09-06 | `e1dc55f`; migration, Paciente, controllers, views, teste | Opt-in persistido e exposto | 012 | Verificada |
+| EV-COD-034 | CÓDIGO | 2023-09-12 | `16d93d2`; fábrica, fallback, canais | Fallback WhatsApp/SMS configurável | 012 | Verificada |
+| EV-COD-035 | CÓDIGO | 2025-01-21 | `e3b2252`; app/Agenda/Disponibilidade.php | Regras de disponibilidade centralizadas | 016 | Verificada |
+| EV-COD-036 | CÓDIGO | 2025-02-18 | `8cd4f7d`; HorarioController, AgendamentoController, teste | API adota serviço de disponibilidade | 016 | Verificada |
+| EV-COD-037 | CÓDIGO | 2025-03-11 | `eff7ee9`; entrypoint, aguardar-banco.php | Espera de Postgres, migrate e seed | 014 | Verificada |
+| EV-COD-038 | CÓDIGO | BASE | `683762f`; docker-compose.yml | Marker de prontidão e dependências por healthcheck | 014 | Verificada |

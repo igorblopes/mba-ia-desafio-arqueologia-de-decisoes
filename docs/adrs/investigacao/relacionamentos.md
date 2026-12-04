@@ -7,3 +7,6 @@
 | REL-003 | DEC-CAND-010 | depends on | DEC-CAND-009 | EV-EMAIL-002, EV-ATA-004 | Pendente |
 | REL-004 | DEC-CAND-012 | amends | DEC-CAND-004 | EV-SLACK-005/015 | Pendente de confirmação |
 | REL-005 | DEC-CAND-008 | depends on | DEC-CAND-007 | EV-SLACK-009/010 | Indício, não conclusão |
+| REL-006 | DEC-CAND-009 | supersedes | DEC-CAND-002 | EV-COD-003..005, EV-COD-024..028 | Corroborado tecnicamente; motivo pendente |
+| REL-007 | DEC-CAND-012 | amends | DEC-CAND-004 | EV-COD-009/010, EV-COD-032..034 | Corroborado tecnicamente |
+| REL-008 | DEC-CAND-016 | extracts responsibility from | Controllers de agenda/API | EV-COD-035/036 | Corroborado tecnicamente |

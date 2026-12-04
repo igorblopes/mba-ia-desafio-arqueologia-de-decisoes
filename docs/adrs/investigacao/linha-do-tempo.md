@@ -35,3 +35,16 @@ Linha exclusivamente documental; não consolida cronologia Git nem vigência atu
 | EVT-GIT-010 | 2023-09 | Integração | WhatsApp Cloud, opt-in, fallback e testes | 174d1ba; e1dc55f; 16d93d2; 0e38e8f | EV-GIT-018/019 | DEC-CAND-012 | Preliminar |
 | EVT-GIT-011 | 2025-01/02 | Refatoração estrutural | Disponibilidade extraída para serviço e API passa a utilizá-lo | e3b2252; 8cd4f7d | EV-GIT-020 | DEC-CAND-016 | Preliminar |
 | EVT-GIT-012 | 2025-03 | Infraestrutura | Entrypoint aguarda Postgres e executa migrations | eff7ee9 | EV-GIT-021 | DEC-CAND-014 | Preliminar |
+
+## Eventos de implementação verificados no código
+
+| Evento ID | Janela | Investigação | Estado anterior | Estado posterior | Evidências | Consequência demonstrável |
+|---|---|---|---|---|---|---|
+| EVT-COD-001 | 2019-05 a 2022-06 | INV-COD-002/009 | `search_path` por schema | `TenantContext` + `TenantScope` + `tenant_id` | EV-COD-003..005, EV-COD-024..028 | Mecanismo de isolamento substituído |
+| EVT-COD-002 | 2020-02 | INV-COD-003 | Envio no comando | dispatch para Redis/worker com guards | EV-COD-006..008 | Processamento assíncrono implementado |
+| EVT-COD-003 | 2020-03 a 2023-09 | INV-COD-004/011 | Canal acoplado/e-mail | contrato, fábrica, WhatsApp e fallback | EV-COD-009/010, EV-COD-032..034 | Seleção e fallback de canais implementados |
+| EVT-COD-004 | 2021-03 | INV-COD-005 | Sem token API | Sanctum + `/api/v1/auth/token` | EV-COD-011..013 | Interface autenticada implementada |
+| EVT-COD-005 | 2021-08 | INV-COD-007 | Disco/sessão locais | S3, URL temporária e Redis session | EV-COD-017..020 | Dependências de estado externo introduzidas |
+| EVT-COD-006 | 2022-05/06 | INV-COD-008/009 | CPF consultável diretamente e schemas | CPF cifrado/hash + tabelas public com tenant | EV-COD-021..028 | Persistência e isolamento alterados |
+| EVT-COD-007 | 2023-05/06 | INV-COD-010 | Busca relacional | experimento Scout/Meili | EV-COD-029..031 | Experimento removido do estado final |
+| EVT-COD-008 | 2025-01/02 | INV-COD-012 | Cálculo nos controllers | serviço `Disponibilidade` | EV-COD-035/036 | Responsabilidade centralizada |

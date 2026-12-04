@@ -13,3 +13,8 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 | NI-007 | DEC-CAND-012 | Vigência do WhatsApp e detalhes no HEAD | Slack | Git/HEAD | ADR/HLD | Pendente |
 | NI-008 | DEC-CAND-014 | Se entrypoint é decisão arquitetural ou automação operacional | Slack | Git/configuração | ADR/fora de escopo | Pendente |
 | NI-009 | Geral | Conteúdo de calls, DMs, threads e ferramentas canceladas | LEIA-ME | Sem fonte local conhecida | Todas | Limitação confirmada |
+
+| NI-010 | DEC-CAND-009/010 | Execução real e completude da cópia/conversão em produção | Código/comandos | Evidência operacional externa ou logs de execução | ADR/HLD | Pendente |
+| NI-011 | DEC-CAND-007/008 | Ambiente AWS/bucket real e execução da migração de 41 mil arquivos | Código e Slack | Infraestrutura/logs não presentes no repositório | ADR/HLD | Pendente |
+| NI-012 | DEC-CAND-012/013 | Respostas dos provedores, retries e comportamento de entrega externa | Código | Observabilidade/provedor/testes de integração | ADR | Pendente |
+| NI-013 | DEC-CAND-014 | Uso do entrypoint em produção e política para migrations/seed | Código/Compose | Configuração de deploy | Fora de escopo histórico local | Pendente |

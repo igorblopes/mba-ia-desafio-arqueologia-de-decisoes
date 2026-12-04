@@ -6,3 +6,12 @@
 | DIV-002 | DEC-CAND-002/009 | Documento 2019 descreve schema por clínica; ata 2022 escolhe schema único | Ambas em momentos distintos | Pode ser evolução, não contradição; Git deve confirmar transição | Pendente |
 | DIV-003 | DEC-CAND-009/010 | E-mail condiciona unificação à conversão; ata diz que falta confirmar execução | Nenhuma definitiva | Fontes prescrevem condição, mas não comprovam conclusão | Pendente |
 | DIV-004 | DEC-CAND-003 | Arquitetura 2019 descreve lembrete síncrono; Slack 2020 descreve fila | Ambas em momentos distintos | Provável mudança temporal; confirmar commits | Pendente |
+
+## Atualização após engenharia reversa
+
+| ID | Situação técnica | Resultado |
+|---|---|---|
+| DIV-001 | Pendente documental | Código confirma unificação, mas não a motivação econômica; ambas as fontes permanecem |
+| DIV-002 | Esclarecida tecnicamente | Não é contradição temporal: schema por clínica foi substituído por tenant_id |
+| DIV-003 | Pendente operacional | Há comando de conversão/cópia e testes, mas execução e completude em produção não são comprovadas |
+| DIV-004 | Esclarecida tecnicamente | Histórico mostra mudança de comando síncrono para job/worker; código não prova toda a motivação |

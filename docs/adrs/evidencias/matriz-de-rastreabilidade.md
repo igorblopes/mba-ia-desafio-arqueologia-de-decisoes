@@ -26,3 +26,15 @@
 | AF-022 | WhatsApp Cloud, opt-in e fallback possuem commits distintos | Evidência direta de Git | EV-GIT-018/019 | 012 | Confirmar HEAD |
 | AF-023 | Disponibilidade foi extraída para serviço e depois usada pela API | Evidência direta de Git | EV-GIT-020 | 016 | Engenharia reversa |
 | AF-024 | Não há commits de merge na ancestralidade investigada | Evidência direta de Git | Inventário Git | Geral | Verificada |
+| AF-025 | O frontend do skeleton foi removido e o estado BASE usa views Blade | Corroborada | EV-COD-001/002, EV-GIT-001 | EV-ATA-001 | DEC-CAND-001 | Corroborada |
+| AF-026 | O isolamento por schema foi substituído por tenant_id, contexto e escopo global | Corroborada | EV-COD-003..005, EV-COD-024..028 | EV-ATA-002/003/004 | DEC-CAND-002/009 | Corroborada; completude operacional desconhecida |
+| AF-027 | Lembretes passaram de envio síncrono para job em Redis/worker com guards de duplicidade | Corroborada | EV-COD-006..008 | EV-SLACK-003/004 | DEC-CAND-003 | Corroborada; exatamente-uma-vez não comprovado |
+| AF-028 | O job de lembrete depende de contrato de canal e fallback configurável | Corroborada | EV-COD-009/010, EV-COD-032..034 | EV-SLACK-005/015 | DEC-CAND-004/012 | Corroborada |
+| AF-029 | Sanctum e login por token foram implementados em etapas separadas | Evidência corroborada | EV-COD-011/012/013, EV-GIT-008/009 | EV-SLACK-007/008 | DEC-CAND-005/006 | Corroborada |
+| AF-030 | S3, migração de anexos, URLs temporárias e Redis session existem no código | Corroborada | EV-COD-017..020 | EV-SLACK-010/011 | DEC-CAND-008 | Corroborada; execução externa desconhecida |
+| AF-031 | CPF cifrado pode ser buscado por HMAC e há comando para converter dados antigos | Corroborada | EV-COD-021..023 | EV-EMAIL-001/002 | DEC-CAND-010 | Corroborada |
+| AF-032 | A unificação possui comando de cópia com remapeamento e testes de isolamento | Corroborada | EV-COD-024..028 | EV-PM-001..003, EV-ATA-003/004 | DEC-CAND-009 | Corroborada; execução em produção desconhecida |
+| AF-033 | Scout/Meilisearch foi experimento removido por três reverts | Evidência direta/corroborada | EV-COD-029..031, EV-GIT-016/017 | EV-SLACK-013/014 | DEC-CAND-011 | Candidata a descarte |
+| AF-034 | WhatsApp Cloud e opt-in persistido alimentam uma cadeia com fallback SMS | Corroborada | EV-COD-032..034 | EV-SLACK-015/016 | DEC-CAND-012 | Corroborada; entrega externa desconhecida |
+| AF-035 | Disponibilidade foi extraída dos controllers e adotada pela API | Evidência direta de código | EV-COD-035/036 | — | DEC-CAND-016 | Corroborada |
+| AF-036 | Entrypoint aguarda Postgres, executa migrate/seed e sinaliza prontidão | Evidência direta de código | EV-COD-037/038 | EV-SLACK-018 | DEC-CAND-014 | Corroborada; escopo operacional |
