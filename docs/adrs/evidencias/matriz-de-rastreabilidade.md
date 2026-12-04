@@ -57,3 +57,7 @@ As afirmações das candidatas aprovadas estão documentadas em ADR-001..ADR-012
 ## Auditoria epistemológica — Passo 12
 
 As 36 afirmações rastreáveis foram rechecadas durante a auditoria das 12 ADRs. Nenhuma foi refutada ou removida. AF-034 permanece corroborada, mas sua consequência foi limitada: o código demonstra fallback sequencial, não redução mensurada de dependência nem entrega externa.
+
+## Rastreabilidade da arquitetura atual — Passo 15
+
+As conclusões as-is do HEAD estão rastreadas em `EV-HEAD-001..030`, na [matriz de evidências do HEAD](matriz-de-evidencias-do-head.md) e no [relatório de engenharia reversa](../investigacao/analise-da-arquitetura-no-head.md). A correlação histórica não foi tratada como prova de vigência: ADR-002 foi marcada como não ativa no HEAD e ADRs Accepted com dependências externas foram classificadas como confirmadas apenas no código/configuração observados.

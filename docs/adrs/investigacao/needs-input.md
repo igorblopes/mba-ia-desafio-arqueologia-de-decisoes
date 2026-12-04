@@ -22,3 +22,7 @@ As lacunas abaixo ainda dependem de Git/código; não são todas Needs Input def
 ## Resultado da auditoria epistemológica — Passo 12
 
 Os 12 Needs Input definitivos foram revisados contra as ADRs e suas fichas: todos permanecem legítimos. Nenhum foi resolvido, removido ou criado durante a auditoria; a ausência de confirmação operacional continua explicitamente registrada.
+
+## Needs Input confirmados no HEAD — Passo 15
+
+A inspeção estática confirmou como desconhecidos: topologia e uso em produção, autoscaling/HA, configuração real de S3/WhatsApp/Twilio/Sentry, execução de migrações, expiração efetiva de tokens, enforcement de papéis, consumidor mobile e métricas/tracing operacionais. Essas lacunas não foram preenchidas por inferência.

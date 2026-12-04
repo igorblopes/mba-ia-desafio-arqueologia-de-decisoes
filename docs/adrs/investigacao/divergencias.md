@@ -19,3 +19,10 @@
 ## Resultado da auditoria epistemológica — Passo 12
 
 DIV-001 e DIV-003 permanecem pendentes por ausência de evidência definitiva sobre motivação econômica e execução completa da conversão. DIV-002 e DIV-004 permanecem registradas como divergências históricas esclarecidas tecnicamente, sem serem apagadas.
+
+## Divergências entre ADRs e HEAD — Passo 15
+
+- ADR-002 está `Superseded`; o HEAD não contém o mecanismo por schema como arquitetura ativa e usa `tenant_id`/escopo global.
+- ADR-007 e ADR-008 são observáveis em Compose/configuração, mas o HEAD não comprova produção.
+- ADR-011 possui código de WhatsApp/fallback, porém os drivers padrão do `.env.example` são `log`; entrega externa permanece desconhecida.
+- ADR-006 possui Sanctum e tokens, mas não há política efetiva de revogação/expiração demonstrada.

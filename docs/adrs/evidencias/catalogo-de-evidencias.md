@@ -111,3 +111,12 @@ Versão consultada: BASE_COMMIT 683762ff17c93179b597bb06c703a80d82d82d06. Os tre
 Todos os identificadores são únicos no catálogo. A validade referencial de hashes e caminhos Git foi verificada; a suficiência semântica é avaliada na [matriz consolidada](matriz-consolidada-de-evidencias.md) e nas fichas por candidata.
 
 Validação do Passo 13: 29 hashes, 37 caminhos históricos e 15 referências documentais citados nas ADRs foram conferidos; não houve referência inválida.
+
+## Evidências da arquitetura atual no HEAD — Passo 15
+
+| Faixa | Quantidade | Escopo |
+|---|---:|---|
+| EV-HEAD-001..030 | 30 | Estrutura, stack, fronteiras, containers, componentes, fluxos, segurança, operação e correlação com ADRs |
+| **Total catalogado** | **120** | 90 evidências históricas + 30 evidências do HEAD |
+
+As evidências `EV-HEAD-*` referem-se ao `HEAD_COMMIT` fixado no relatório do Passo 15 e não alteram os IDs históricos anteriores.
