@@ -48,7 +48,8 @@
 | 20 | Elaboração e validação do C4 Nível 3 — Componentes | Concluído com bloqueio operacional local | c4/horalis-c3.puml |
 | 21 | Validação integrada dos diagramas C4 e HLD | Concluído semanticamente com bloqueio operacional local | auditoria/relatorio-de-validacao-arquitetural-integrada.md |
 | 22 | Consolidação da rastreabilidade e registros de uso da IA | Concluído com limitações de recuperação | auditoria/relatorio-de-rastreabilidade-e-uso-da-ia.md |
-| 23 | Elaboração da documentação final e README | Próximo passo autorizado | — |
+| 23 | Elaboração da documentação final e README | Concluído com limitações declaradas | README.md |
+| 24 | Auditoria adversarial das evidências e cobertura arquitetural | Próximo passo autorizado | — |
 | 9 | Ciclos e relações | Pendente | — |
 | 10 | ADRs | Pendente | — |
 | 11 | Índice | Pendente | — |
@@ -84,6 +85,15 @@
 - Intervenções humanas: somente briefs/autorização sequencial são comprováveis; não há revisão humana formal registrada.
 - Material para README e transferência para Passo 23 produzidos.
 - Status: INCOMPLETO pelas limitações de recuperação dos prompts integrais/intervenções e pelas limitações técnicas já registradas.
+
+## Atualização do Passo 23
+
+- README final substituiu o enunciado original e preserva links ao upstream e ao `BASE_COMMIT`.
+- Matriz de validação do README e relatório de documentação final produzidos.
+- Dois prompts reais e dois erros reais selecionados com evidências e correções.
+- Links e consistência factual revisados; nenhum placeholder identificado.
+- Passo 24 preparado, sem antecipar sua auditoria adversarial.
+- Status: INCOMPLETO pelas limitações técnicas e pela recuperação parcial de logs/prompts/intervenções humanas.
 
 ## Atualização do Passo 20
 

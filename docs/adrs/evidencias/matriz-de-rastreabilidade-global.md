@@ -13,3 +13,7 @@
 ## Cadeia de sustentação
 
 Fontes originais → evidências `EV-*` → afirmações `AF-*` → candidatas `DEC-CAND-*` → ADR-001..ADR-012 → HLD e C4. Relatórios da IA são registros derivados e não foram tratados como fontes históricas independentes.
+
+## Documentação final
+
+O README usa esta cadeia por meio de links para o índice, HLD, C4, catálogos, auditorias e evidências para o README. A seleção de prompts e erros está explicitamente limitada ao que possui registro verificável.
